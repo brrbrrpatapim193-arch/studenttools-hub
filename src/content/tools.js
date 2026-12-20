@@ -1,0 +1,90 @@
+/** Shared tool metadata used by the homepage, navigation, guide cards, and related-tool lists. */
+export const TOOLS = Object.freeze([
+  {
+    id: 'gpa',
+    name: 'GPA Calculator',
+    category: 'Grades',
+    categoryKey: 'grades',
+    icon: 'calculator',
+    color: 'blue',
+    path: '/gpa-calculator/',
+    description: 'Calculate semester and cumulative GPA.',
+    cardDescription:
+      'Calculate semester and cumulative GPA with credit-weighted courses, plus/minus grading, and custom grade point scales.',
+    cta: 'Open GPA Calculator',
+    features: ['Credit-weighted', 'Cumulative mode'],
+    search: 'gpa grade point average semester cumulative credits quality points weighted custom scale honors',
+    guidePath: '/guides/how-to-calculate-gpa/',
+  },
+  {
+    id: 'final-grade',
+    name: 'Final Grade Calculator',
+    category: 'Grades',
+    categoryKey: 'grades',
+    icon: 'target',
+    color: 'indigo',
+    path: '/final-grade-calculator/',
+    description: 'Find the grade you need on your final exam.',
+    cardDescription:
+      'Find the score you need on your final exam, compare your target with a passing threshold, and calculate weighted or points-based grades.',
+    cta: 'Open Final Grade Calculator',
+    features: ['Target & pass check', 'Weighted & points'],
+    search: 'final exam grade needed target pass fail weighted assignments categories points based percentage',
+    guidePath: '/guides/how-to-calculate-final-grade/',
+  },
+  {
+    id: 'apa',
+    name: 'APA Citation Generator',
+    category: 'Writing',
+    categoryKey: 'writing',
+    icon: 'quote',
+    color: 'teal',
+    path: '/apa-citation-generator/',
+    description: 'Format references for academic papers.',
+    cardDescription:
+      'Format APA 7th edition references and in-text citations for websites, books, journal articles, news, magazines, and book chapters.',
+    cta: 'Open Citation Generator',
+    features: ['APA 7th edition', 'Bibliography builder'],
+    search: 'apa citation generator 7th edition reference bibliography in-text website book journal article news magazine chapter doi',
+    guidePath: '/guides/apa-citation-basics/',
+  },
+  {
+    id: 'word-counter',
+    name: 'Word Counter',
+    category: 'Writing',
+    categoryKey: 'writing',
+    icon: 'text',
+    color: 'amber',
+    path: '/word-counter/',
+    description: 'Count words, characters, sentences, and paragraphs.',
+    cardDescription:
+      'Count words, characters, sentences, and paragraphs as you type, track a word goal, and estimate reading and speaking time privately.',
+    cta: 'Open Word Counter',
+    features: ['Live statistics', 'Word goal tracker'],
+    search: 'word counter character count essay words reading time speaking time paragraphs sentences goal tracker text editor',
+    guidePath: '/guides/how-long-is-a-500-word-essay/',
+  },
+  {
+    id: 'study-schedule',
+    name: 'Study Schedule Generator',
+    category: 'Study',
+    categoryKey: 'study',
+    icon: 'calendar-check',
+    color: 'violet',
+    path: '/study-schedule-generator/',
+    description: 'Create a personalized study timetable.',
+    cardDescription:
+      'Build a realistic study timetable around your exams, assignment deadlines, difficulty, priority, and available hours. Export it to your calendar.',
+    cta: 'Create Study Schedule',
+    features: ['Exam & deadline aware', 'Calendar export'],
+    search: 'study schedule generator timetable planner exam dates deadlines subjects priority difficulty calendar ics weekly',
+    guidePath: '/guides/weekly-study-schedule/',
+  },
+]);
+
+export const TOOL_BY_ID = Object.fromEntries(TOOLS.map((tool) => [tool.id, tool]));
+export const TOOLS_BY_CATEGORY = Object.freeze({
+  grades: TOOLS.filter((tool) => tool.categoryKey === 'grades'),
+  writing: TOOLS.filter((tool) => tool.categoryKey === 'writing'),
+  study: TOOLS.filter((tool) => tool.categoryKey === 'study'),
+});

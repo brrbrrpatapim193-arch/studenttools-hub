@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+  
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StudentTools Hub — Free Student Tools for Better Grades and Faster Studying</title>
+    <meta name="description" content="Free browser-based tools for students: GPA calculator, final grade calculator, APA 7 citation generator, word counter, and study schedule generator. No sign-up, no uploads." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="author" content="StudentTools Hub" />
+    <link rel="canonical" href="https://studenttools-hub.example/" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="StudentTools Hub" />
+    <meta property="og:title" content="StudentTools Hub — Free Student Tools for Better Grades and Faster Studying" />
+    <meta property="og:description" content="Free browser-based tools for students: GPA calculator, final grade calculator, APA 7 citation generator, word counter, and study schedule generator. No sign-up, no uploads." />
+    <meta property="og:url" content="https://studenttools-hub.example/" />
+    <meta property="og:image" content="https://studenttools-hub.example/assets/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="StudentTools Hub — free student tools for grades, writing, and study planning" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="StudentTools Hub — Free Student Tools for Better Grades and Faster Studying" />
+    <meta name="twitter:description" content="Free browser-based tools for students: GPA calculator, final grade calculator, APA 7 citation generator, word counter, and study schedule generator. No sign-up, no uploads." />
+    <meta name="twitter:image" content="https://studenttools-hub.example/assets/og-cover.png" />
+    <script>(function(){try{var t=localStorage.getItem('studenttools-hub:theme');if(t==='dark'){document.documentElement.dataset.theme='dark';}}catch(e){}})();</script>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"StudentTools Hub","url":"https://studenttools-hub.example/","description":"Free browser-based tools for students: GPA calculator, final grade calculator, APA 7 citation generator, word counter, and study schedule generator. No sign-up, no uploads.","inLanguage":"en"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"StudentTools Hub","url":"https://studenttools-hub.example/","logo":"https://studenttools-hub.example/assets/apple-touch-icon.png","description":"Free, private, browser-based academic tools for students."}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is StudentTools Hub really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All five tools are free to use without an account, subscription, or trial. The site is designed to be supported by clearly labeled advertising when the owner enables it, and advertising is disabled by default."}},{"@type":"Question","name":"Do I need to create an account or sign in?","acceptedAnswer":{"@type":"Answer","text":"No. Every tool works immediately in your browser. Optional Save and Load buttons store your own data only on your device when you choose them."}},{"@type":"Question","name":"Is my data private?","acceptedAnswer":{"@type":"Answer","text":"The tools run entirely in your browser. Grades, essay text, citation details, and study schedules are not uploaded to a server. If you choose to save something locally, it stays in your browser storage until you clear it or clear your browser data."}},{"@type":"Question","name":"Are the GPA and final grade results official?","acceptedAnswer":{"@type":"Answer","text":"No. They are estimates based on the numbers and grading scale you enter. Schools differ in grading scales, rounding, repeat policies, and weighting, so confirm important decisions with your registrar or instructor."}},{"@type":"Question","name":"Does the APA Citation Generator look up sources automatically?","acceptedAnswer":{"@type":"Answer","text":"No. It formats only the author, date, title, and publication details you type. It does not search for sources or verify that they exist. Always compare the generated citation with the original source and your instructor’s guidelines."}},{"@type":"Question","name":"Does the site work on phones and tablets?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every page is responsive, keyboard accessible, and usable on mobile, tablet, and desktop. Your text and saved work never leave your device."}}]}</script>
+  </head>
+  <body data-page="home" data-ad-page="home" data-base="/">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" role="img" aria-label="StudentTools Hub logo">
+  <defs>
+    <linearGradient id="sth-logo-grad-1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="44" height="44" rx="13" fill="url(#sth-logo-grad-1)"/>
+  <path d="M22 12.5 9 18.8l13 6.3 13-6.3-13-6.3Z" fill="#fff"/>
+  <path d="M14.5 22.2v5.4c0 2.3 3.4 4.1 7.5 4.1s7.5-1.8 7.5-4.1v-5.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 18.8v7.4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="35.5" cy="10.5" r="4.2" fill="#2DD4BF"/>
+  <path d="m35.5 8.2.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.6Z" fill="#fff"/>
+</svg>
+        <span class="brand__name">StudentTools <span>Hub</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/" aria-current="page">Home</a></li>
+          
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-grades">
+          Grade Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-grades">
+          <li><a href="/gpa-calculator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span><span class="dropdown__text"><strong>GPA Calculator</strong><span>Calculate semester and cumulative GPA.</span></span></a></li><li><a href="/final-grade-calculator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span><span class="dropdown__text"><strong>Final Grade Calculator</strong><span>Find the grade you need on your final exam.</span></span></a></li><li><a href="/guides/how-to-calculate-gpa/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>How to Calculate GPA</strong><span>Step-by-step guide</span></span></a></li>
+        </ul>
+      </li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-writing">
+          Writing Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-writing">
+          <li><a href="/apa-citation-generator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span><span class="dropdown__text"><strong>APA Citation Generator</strong><span>Format references for academic papers.</span></span></a></li><li><a href="/word-counter/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg></span><span class="dropdown__text"><strong>Word Counter</strong><span>Count words, characters, sentences, and paragraphs.</span></span></a></li><li><a href="/guides/apa-citation-basics/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>APA Citation Basics</strong><span>APA 7 guide with examples</span></span></a></li>
+        </ul>
+      </li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-study">
+          Study Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-study">
+          <li><a href="/study-schedule-generator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg></span><span class="dropdown__text"><strong>Study Schedule Generator</strong><span>Create a personalized study timetable.</span></span></a></li><li><a href="/guides/weekly-study-schedule/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>Weekly Study Schedule Guide</strong><span>Build a plan you can follow</span></span></a></li>
+        </ul>
+      </li>
+          <li><a class="nav-link" href="/guides/">Guides</a></li>
+          <li><a class="nav-link" href="/about/">About</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon--sun"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></span>
+          <span class="theme-icon--moon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg></span>
+        </button>
+        <a class="btn btn--primary btn--sm header__cta" href="/#tools">Browse Tools</a>
+        <button type="button" class="icon-btn nav-burger" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span class="burger-icon--open"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="burger-icon--close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile navigation" hidden>
+      
+        <div class="mobile-nav__group">
+          
+          <ul class="mobile-nav__links">
+            <li><a href="/" aria-current="page">Home <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Grade Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/gpa-calculator/">GPA Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/final-grade-calculator/">Final Grade Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/how-to-calculate-gpa/">How to Calculate GPA <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Writing Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/apa-citation-generator/">APA Citation Generator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/word-counter/">Word Counter <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/apa-citation-basics/">APA Citation Basics <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Study Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/study-schedule-generator/">Study Schedule Generator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/weekly-study-schedule/">Weekly Study Schedule Guide <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Explore</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/guides/">Guides <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/about/">About <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/contact/">Contact <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+      <a class="btn btn--primary btn--block mobile-nav__cta" href="/#tools">Browse All Tools</a>
+    </nav>
+  </header>
+    <main id="main" tabindex="-1">
+
+    <section class="home-hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge"><span class="hero-badge__dot"></span> Free academic toolkit · No sign-up</span>
+          <h1 class="hero-title">Free Student Tools for <span class="highlight">Better Grades</span> and Faster Studying</h1>
+          <p class="hero-lead">Calculate your GPA, plan your final grades, generate APA citations, count essay words, and organize your study schedule for free.</p>
+
+          <form class="hero-search" role="search" data-tool-search aria-label="Search student tools">
+            <div class="hero-search__row">
+              <div class="hero-search__field">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+                <label class="sr-only" for="tool-search-input">Search student tools</label>
+                <input class="hero-search__input" id="tool-search-input" type="search" placeholder="Search tools: GPA, APA, words…" data-tool-search-input autocomplete="off" aria-controls="tool-search-results" aria-describedby="tool-search-status" />
+              </div>
+              <button type="submit" class="btn btn--primary">Search tools</button>
+            </div>
+            <div class="hero-search__results" id="tool-search-results" data-tool-search-results hidden>
+              <p class="hero-search__status" id="tool-search-status" data-tool-search-status role="status" aria-live="polite"></p>
+              <ul class="hero-search__list" data-tool-search-list></ul>
+              <p class="hero-search__empty" data-tool-search-empty hidden>No tools match that search. Try “GPA”, “citation”, “words”, or “schedule”.</p>
+            </div>
+          </form>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg" href="#tools"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg> Browse All Tools</a>
+            <a class="btn btn--secondary btn--lg" href="#grade-tools"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg> Explore Grades</a>
+          </div>
+
+          <ul class="hero-points">
+            <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8 5.2-5.5"/></svg> Always free</li>
+            <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8 5.2-5.5"/></svg> No account needed</li>
+            <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8 5.2-5.5"/></svg> Runs in your browser</li>
+          </ul>
+        </div>
+        
+  <div class="hero-visual" aria-hidden="true">
+    <div class="hero-visual__glow hero-visual__glow--one"></div>
+    <div class="hero-visual__glow hero-visual__glow--two"></div>
+
+    <div class="hero-card hero-card--snapshot">
+      <div class="snapshot-head">
+        <span class="snapshot-head__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span>
+        <strong>Semester snapshot</strong>
+        <span class="badge badge--green">On track</span>
+      </div>
+      <div class="snapshot-body">
+        <div class="gpa-ring">
+          <svg viewBox="0 0 100 100">
+            <defs>
+              <linearGradient id="hero-ring-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2563EB" />
+                <stop offset="1" stop-color="#4F46E5" />
+              </linearGradient>
+            </defs>
+            <circle class="gpa-ring__track" cx="50" cy="50" r="40"></circle>
+            <circle class="gpa-ring__value" cx="50" cy="50" r="40" stroke-dasharray="251.3" stroke-dashoffset="52"></circle>
+          </svg>
+          <div class="gpa-ring__label"><strong>3.60</strong><span>GPA</span></div>
+        </div>
+        <div class="snapshot-bars">
+          <div>
+            <div class="snapshot-bar__top"><span>Mathematics</span><span>A · 4.0</span></div>
+            <div class="snapshot-bar__track"><div class="snapshot-bar__fill" style="width:100%"></div></div>
+          </div>
+          <div>
+            <div class="snapshot-bar__top"><span>English</span><span>B · 3.0</span></div>
+            <div class="snapshot-bar__track"><div class="snapshot-bar__fill snapshot-bar__fill--indigo" style="width:75%"></div></div>
+          </div>
+          <div>
+            <div class="snapshot-bar__top"><span>Biology</span><span>A− · 3.7</span></div>
+            <div class="snapshot-bar__track"><div class="snapshot-bar__fill snapshot-bar__fill--teal" style="width:92.5%"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="snapshot-foot"><span>12 credits included</span><span><strong>Weighted by credit hours</strong></span></div>
+    </div>
+
+    <div class="hero-float hero-float--words"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg> 1,240 words · 5 min read</div>
+
+    <div class="hero-card hero-card--citation">
+      <div class="citation-mini__head"><span>APA 7th edition</span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></div>
+      <p class="citation-mini__text">Jackson, L. M. (2019). <em>The psychology of prejudice</em> (2nd ed.). American Psychological Association.</p>
+    </div>
+
+    <div class="hero-float hero-float--private"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg> 100% in your browser</div>
+
+    <div class="hero-card hero-card--schedule">
+      <div class="schedule-mini__head"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg> This week’s study plan</div>
+      <div class="schedule-mini__week">
+        <div class="schedule-mini__day">M<span class="schedule-mini__slot"></span><span class="schedule-mini__slot schedule-mini__slot--teal"></span></div>
+        <div class="schedule-mini__day">T<span class="schedule-mini__slot"></span><span class="schedule-mini__slot schedule-mini__slot--indigo"></span></div>
+        <div class="schedule-mini__day">W<span class="schedule-mini__slot schedule-mini__slot--teal"></span><span class="schedule-mini__slot"></span></div>
+        <div class="schedule-mini__day">T<span class="schedule-mini__slot schedule-mini__slot--indigo"></span><span class="schedule-mini__slot schedule-mini__slot--empty"></span></div>
+        <div class="schedule-mini__day">F<span class="schedule-mini__slot"></span><span class="schedule-mini__slot schedule-mini__slot--teal"></span></div>
+      </div>
+      <div class="schedule-mini__foot"><span class="schedule-mini__dot"></span> 45 min sessions · 10 min breaks</div>
+    </div>
+  </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Why students use StudentTools Hub">
+      <div class="container trust-grid">
+        <div class="trust-item"><span class="trust-item__icon trust-item__icon--blue"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg></span><div><strong>Private by design</strong><span>Your inputs stay on your device</span></div></div>
+        <div class="trust-item"><span class="trust-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2.5 4.5 13H11l-1 8.5L18.5 11H12l1-8.5Z"/></svg></span><div><strong>Instant answers</strong><span>Results update as you work</span></div></div>
+        <div class="trust-item"><span class="trust-item__icon trust-item__icon--blue"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3.2 3.2 0 0 1 0 5.8M17.5 14.9c2 .7 3.5 2.6 3.5 5.1"/></svg></span><div><strong>Built for students</strong><span>College and university focused</span></div></div>
+        <div class="trust-item"><span class="trust-item__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8 5.2-5.5"/></svg></span><div><strong>No paywalls</strong><span>Every tool is free to use</span></div></div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="tools" aria-labelledby="popular-tools-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow">Popular Student Tools</p>
+          <h2 id="popular-tools-title">Five free tools for grades, writing, and study planning</h2>
+          <p>Pick a tool and start working right away. No account, no uploads, and no software to install. <span class="text-muted" data-tools-count>Showing all 5 tools</span></p>
+        </div>
+        <div class="tool-grid" data-tools-grid>
+          
+  <article class="tool-card tool-card--blue" data-search="gpa grade point average semester cumulative credits quality points weighted custom scale honors" data-title="GPA Calculator" data-category="Grades" data-href="/gpa-calculator/">
+    <div class="tool-card__top">
+      <span class="tool-icon tool-icon--blue"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span>
+      <span class="badge badge--blue">Grades</span>
+    </div>
+    <h3 class="tool-card__title">GPA Calculator</h3>
+    <p class="tool-card__desc">Calculate semester and cumulative GPA with credit-weighted courses, plus/minus grading, and custom grade point scales.</p>
+    <ul class="tool-card__features">
+      <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Credit-weighted</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Cumulative mode</li>
+    </ul>
+    <div class="tool-card__footer">
+      <a class="btn btn--card" href="/gpa-calculator/">Open GPA Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+  <article class="tool-card tool-card--indigo" data-search="final exam grade needed target pass fail weighted assignments categories points based percentage" data-title="Final Grade Calculator" data-category="Grades" data-href="/final-grade-calculator/">
+    <div class="tool-card__top">
+      <span class="tool-icon tool-icon--indigo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+      <span class="badge badge--indigo">Grades</span>
+    </div>
+    <h3 class="tool-card__title">Final Grade Calculator</h3>
+    <p class="tool-card__desc">Find the score you need on your final exam, compare your target with a passing threshold, and calculate weighted or points-based grades.</p>
+    <ul class="tool-card__features">
+      <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Target &amp; pass check</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Weighted &amp; points</li>
+    </ul>
+    <div class="tool-card__footer">
+      <a class="btn btn--card" href="/final-grade-calculator/">Open Final Grade Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+  <article class="tool-card tool-card--teal" data-search="apa citation generator 7th edition reference bibliography in-text website book journal article news magazine chapter doi" data-title="APA Citation Generator" data-category="Writing" data-href="/apa-citation-generator/">
+    <div class="tool-card__top">
+      <span class="tool-icon tool-icon--teal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span>
+      <span class="badge badge--teal">Writing</span>
+    </div>
+    <h3 class="tool-card__title">APA Citation Generator</h3>
+    <p class="tool-card__desc">Format APA 7th edition references and in-text citations for websites, books, journal articles, news, magazines, and book chapters.</p>
+    <ul class="tool-card__features">
+      <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> APA 7th edition</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Bibliography builder</li>
+    </ul>
+    <div class="tool-card__footer">
+      <a class="btn btn--card" href="/apa-citation-generator/">Open Citation Generator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+  <article class="tool-card tool-card--amber" data-search="word counter character count essay words reading time speaking time paragraphs sentences goal tracker text editor" data-title="Word Counter" data-category="Writing" data-href="/word-counter/">
+    <div class="tool-card__top">
+      <span class="tool-icon tool-icon--amber"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg></span>
+      <span class="badge badge--amber">Writing</span>
+    </div>
+    <h3 class="tool-card__title">Word Counter</h3>
+    <p class="tool-card__desc">Count words, characters, sentences, and paragraphs as you type, track a word goal, and estimate reading and speaking time privately.</p>
+    <ul class="tool-card__features">
+      <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Live statistics</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Word goal tracker</li>
+    </ul>
+    <div class="tool-card__footer">
+      <a class="btn btn--card" href="/word-counter/">Open Word Counter <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+  <article class="tool-card tool-card--violet" data-search="study schedule generator timetable planner exam dates deadlines subjects priority difficulty calendar ics weekly" data-title="Study Schedule Generator" data-category="Study" data-href="/study-schedule-generator/">
+    <div class="tool-card__top">
+      <span class="tool-icon tool-icon--violet"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg></span>
+      <span class="badge badge--violet">Study</span>
+    </div>
+    <h3 class="tool-card__title">Study Schedule Generator</h3>
+    <p class="tool-card__desc">Build a realistic study timetable around your exams, assignment deadlines, difficulty, priority, and available hours. Export it to your calendar.</p>
+    <ul class="tool-card__features">
+      <li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Exam &amp; deadline aware</li><li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Calendar export</li>
+    </ul>
+    <div class="tool-card__footer">
+      <a class="btn btn--card" href="/study-schedule-generator/">Create Study Schedule <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+  </article>
+        </div>
+        <div class="tools-empty" data-tools-empty hidden>
+          <p><strong>No tools match that search.</strong> Try a broader word like “grades”, “writing”, or “schedule”.</p>
+          <button type="button" class="btn btn--secondary btn--sm mt-2" data-clear-search><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5v5h5"/><path d="M4.6 10A8 8 0 1 1 6 17"/></svg> Clear search</button>
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="section" id="grade-tools" aria-labelledby="grade-tools-title">
+      <div class="container band">
+        <div class="band__copy">
+          <p class="eyebrow">Grade Calculators</p>
+          <h2 id="grade-tools-title">Know where you stand — and what you need next</h2>
+          <p>Turn your grades into a clear plan. Weighted GPA calculations show how each course affects your average, while the final grade calculator tells you exactly what score to aim for on exam day.</p>
+          <div class="band-links">
+            <a class="band-link" href="/gpa-calculator/">
+              <span class="band-link__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span>
+              <span class="band-link__body"><strong>GPA Calculator</strong><span>Semester and cumulative GPA with credit hours, plus/minus grading, and custom scales.</span></span>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+            </a>
+            <a class="band-link" href="/final-grade-calculator/">
+              <span class="band-link__icon band-link__icon--indigo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+              <span class="band-link__body"><strong>Final Grade Calculator</strong><span>Find the final exam score you need, compare a passing threshold, or calculate weighted and points-based grades.</span></span>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <p class="band-note"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8h.01"/></svg> Results are estimates. Grading scales, rounding, and course policies vary by school, so confirm important decisions with your registrar or instructor.</p>
+        </div>
+        
+  <div class="band__visual">
+    <div class="mock-panel mock-panel--blue">
+      <div class="mock-panel__head"><strong><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> Final grade check</strong><span class="badge badge--blue">Example</span></div>
+      <div class="mock-course">
+        <span class="mock-course__icon">M</span>
+        <div class="mock-course__body"><strong>Mathematics</strong><span>3 credits · grade A</span></div>
+        <span class="mock-course__grade">4.0</span>
+      </div>
+      <div class="mock-course">
+        <span class="mock-course__icon mock-course__icon--teal">E</span>
+        <div class="mock-course__body"><strong>English</strong><span>4 credits · grade B</span></div>
+        <span class="mock-course__grade">3.0</span>
+      </div>
+      <div class="mock-gauge">
+        <div class="mock-gauge__top"><span>Final exam score needed for 85%</span><strong>96.67%</strong></div>
+        <div class="mock-gauge__track"><div class="mock-gauge__fill"></div><span class="mock-gauge__marker" title="Target"></span></div>
+        <div class="mock-gauge__legend"><span>Current grade 80%</span><span>Final worth 30%</span></div>
+      </div>
+    </div>
+  </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="writing-tools" aria-labelledby="writing-tools-title">
+      <div class="container band band--reverse">
+        
+  <div class="band__visual">
+    <div class="mock-stack">
+      <div class="mock-ref">
+        <div class="mock-ref__label"><span>Reference preview</span><span class="badge badge--teal">APA 7</span></div>
+        <p>Drollinger, T., Comer, L. B., &amp; Warrington, P. T. (2006). Development and validation of the active empathetic listening scale. <em>Psychology &amp; Marketing, 23</em>(2), 161–180. https://doi.org/10.1002/mar.20105</p>
+        <div class="mock-ref__foot"><span class="badge badge--outline">Journal article</span><span class="badge badge--outline">In text: (Drollinger et al., 2006)</span></div>
+      </div>
+      <div class="mock-stats">
+        <div class="mock-stat"><span>Words</span><strong>1,240</strong></div>
+        <div class="mock-stat"><span>Reading time</span><strong>5 min 31 sec</strong></div>
+        <div class="mock-stat"><span>Paragraphs</span><strong>6</strong></div>
+      </div>
+      <div class="mock-goal">
+        <div class="mock-goal__top"><span>Essay goal: 1,500 words</span><span>83%</span></div>
+        <div class="mock-goal__track"><div class="mock-goal__fill"></div></div>
+      </div>
+    </div>
+  </div>
+        <div class="band__copy">
+          <p class="eyebrow eyebrow--teal">Academic Writing Tools</p>
+          <h2 id="writing-tools-title">Write cleaner papers from first draft to final citation</h2>
+          <p>Keep momentum while you write. Check your word count and reading time as you type, then format APA 7th edition references and in-text citations for your bibliography.</p>
+          <div class="band-links">
+            <a class="band-link" href="/apa-citation-generator/">
+              <span class="band-link__icon band-link__icon--teal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span>
+              <span class="band-link__body"><strong>APA Citation Generator</strong><span>References and in-text citations for websites, books, journal articles, news, magazines, and book chapters, plus a bibliography builder.</span></span>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+            </a>
+            <a class="band-link" href="/word-counter/">
+              <span class="band-link__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg></span>
+              <span class="band-link__body"><strong>Word Counter</strong><span>Live word, character, sentence, and paragraph counts with a goal tracker and reading-time estimates.</span></span>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <p class="band-note"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg> Your essay text and citation details are processed locally. Nothing is uploaded, and nothing is saved unless you choose to save it.</p>
+        </div>
+      </div>
+      <div class="container">
+        
+      </div>
+    </section>
+
+    <section class="section section--white" id="study-tools" aria-labelledby="study-tools-title">
+      <div class="container band">
+        <div class="band__copy">
+          <p class="eyebrow">Study Planning</p>
+          <h2 id="study-tools-title">Turn deadlines into a study plan you can follow</h2>
+          <p>Tell the Study Schedule Generator when your exams and assignments are due, how hard each subject feels, and when you are actually free. It builds a realistic timetable with breaks, spreads sessions across your available days, and flags work that will not fit.</p>
+          <div class="band-links">
+            <a class="band-link" href="/study-schedule-generator/">
+              <span class="band-link__icon band-link__icon--indigo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg></span>
+              <span class="band-link__body"><strong>Study Schedule Generator</strong><span>Prioritize urgent deadlines, edit sessions, track completion, print your timetable, or export it as an .ics calendar file.</span></span>
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <p class="band-note"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> Dates and times use your device's local time zone, so sessions import into your calendar at the right local time.</p>
+        </div>
+        
+  <div class="band__visual">
+    <div class="mock-panel mock-panel--indigo">
+      <div class="mock-panel__head"><strong><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg> Sample study week</strong><span class="badge badge--violet">Auto-planned</span></div>
+      <div class="mock-week">
+        <div class="mock-week__day"><span class="mock-week__name">Mon</span><div class="mock-week__blocks"><span class="mock-block mock-block--teal">History</span><span class="mock-block mock-block--teal">History</span><span class="mock-block">Math</span></div></div>
+        <div class="mock-week__day"><span class="mock-week__name">Tue</span><div class="mock-week__blocks"><span class="mock-block mock-block--teal">History</span><span class="mock-block">Math</span><span class="mock-block mock-block--indigo">Biology</span></div></div>
+        <div class="mock-week__day"><span class="mock-week__name">Wed</span><div class="mock-week__blocks"><span class="mock-block">Math</span><span class="mock-block">Math</span><span class="mock-block mock-block--indigo">Biology</span></div></div>
+        <div class="mock-week__day"><span class="mock-week__name">Thu</span><div class="mock-week__blocks"><span class="mock-block">Math</span><span class="mock-block mock-block--indigo">Biology</span><span class="mock-block mock-block--empty">Free</span></div></div>
+        <div class="mock-week__day"><span class="mock-week__name">Fri</span><div class="mock-week__blocks"><span class="mock-block mock-block--indigo">Biology</span><span class="mock-block mock-block--empty">Free</span></div></div>
+      </div>
+      <div class="mock-legend">
+        <span><span class="mock-dot"></span> Mathematics</span>
+        <span><span class="mock-dot mock-dot--indigo"></span> Biology</span>
+        <span><span class="mock-dot mock-dot--teal"></span> History Essay</span>
+      </div>
+    </div>
+  </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works" aria-labelledby="how-it-works-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow">How It Works</p>
+          <h2 id="how-it-works-title">Three steps from question to answer</h2>
+          <p>StudentTools Hub keeps the process simple: choose a tool, enter your details, and get a clear result you can check and use.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-card__top"><span class="step-card__num">STEP 01</span><span class="step-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span></div>
+            <h3>Choose a tool</h3>
+            <p>Open the GPA calculator, final grade calculator, APA citation generator, word counter, or study schedule generator. Every tool is free and works without an account.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-card__top"><span class="step-card__num">STEP 02</span><span class="step-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17v3Z"/><path d="M13.5 8.5l3 3M13 20h7"/></svg></span></div>
+            <h3>Enter your details</h3>
+            <p>Type your grades, paste your essay, describe your source, or list your deadlines. The forms explain what each field means and validate entries as you go.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-card__top"><span class="step-card__num">STEP 03</span><span class="step-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 1.6 4.9L18.5 9.5l-4.9 1.6L12 16l-1.6-4.9L5.5 9.5l4.9-1.6L12 3Z"/><path d="m19 15 .7 2.1 2.1.7-2.1.7L19 20.6l-.7-2.1-2.1-.7 2.1-.7L19 15Z"/></svg></span></div>
+            <h3>Get an instant answer</h3>
+            <p>See a clear result with the reasoning behind it. Copy, print, download, or save it locally if you want to keep it for later.</p>
+          </article>
+        </div>
+        <div class="privacy-banner">
+          <span class="privacy-banner__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg></span>
+          <div>
+            <strong>Your work stays in your browser</strong>
+            <p>All five tools run entirely on your device. Course grades, essay text, citation entries, and study schedules are never sent to our servers. Optional save buttons use your browser's local storage, and you can clear saved data at any time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="faq" aria-labelledby="home-faq-title">
+      <div class="container container--narrow">
+        <div class="section__head section__head--center">
+          <p class="eyebrow">Frequently Asked Questions</p>
+          <h2 id="home-faq-title">Questions students ask before getting started</h2>
+        </div>
+        <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Is StudentTools Hub really free? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Yes. All five tools are free to use without an account, subscription, or trial. The site is designed to be supported by clearly labeled advertising when the owner enables it, and advertising is disabled by default.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Do I need to create an account or sign in? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>No. Every tool works immediately in your browser. Optional Save and Load buttons store your own data only on your device when you choose them.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Is my data private? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>The tools run entirely in your browser. Grades, essay text, citation details, and study schedules are not uploaded to a server. If you choose to save something locally, it stays in your browser storage until you clear it or clear your browser data.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Are the GPA and final grade results official? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>No. They are estimates based on the numbers and grading scale you enter. Schools differ in grading scales, rounding, repeat policies, and weighting, so confirm important decisions with your registrar or instructor.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Does the APA Citation Generator look up sources automatically? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>No. It formats only the author, date, title, and publication details you type. It does not search for sources or verify that they exist. Always compare the generated citation with the original source and your instructor’s guidelines.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Does the site work on phones and tablets? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Yes. Every page is responsive, keyboard accessible, and usable on mobile, tablet, and desktop. Your text and saved work never leave your device.</p></div>
+      </details></div>
+      </div>
+    </section>
+
+    <section class="section" id="guides" aria-labelledby="latest-guides-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Latest Student Guides</p>
+          <h2 id="latest-guides-title">Practical guides for grades, writing, and study planning</h2>
+          <p>Original, plain-language explanations that show the formulas, examples, and common mistakes behind each tool.</p>
+        </div>
+        <div class="guide-grid">
+          
+  <article class="guide-card">
+    <div class="guide-card__art guide-card__art--blue">
+      <span class="guide-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span>
+      <span class="guide-card__art-label">Grades</span>
+    </div>
+    <div class="guide-card__body">
+      <div class="guide-card__meta"><span class="badge badge--outline">Grades</span><span>8 min read</span></div>
+      <h3><a href="/guides/how-to-calculate-gpa/">How to Calculate GPA: A Step-by-Step Guide</a></h3>
+      <p class="guide-card__excerpt">Learn the weighted GPA formula, how credit hours change your average, how to combine a previous GPA with new grades, and why grading scales differ by school.</p>
+      <div class="guide-card__foot"><a class="link-arrow" href="/guides/how-to-calculate-gpa/">Read guide <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </article>
+  <article class="guide-card">
+    <div class="guide-card__art guide-card__art--teal">
+      <span class="guide-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span>
+      <span class="guide-card__art-label">Writing</span>
+    </div>
+    <div class="guide-card__body">
+      <div class="guide-card__meta"><span class="badge badge--outline">Writing</span><span>9 min read</span></div>
+      <h3><a href="/guides/apa-citation-basics/">APA 7th Edition Citation Basics: Books, Websites, and Journal Articles</a></h3>
+      <p class="guide-card__excerpt">A practical guide to APA 7 references and in-text citations, with examples for books, websites, and journal articles, plus rules for missing authors and dates.</p>
+      <div class="guide-card__foot"><a class="link-arrow" href="/guides/apa-citation-basics/">Read guide <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </article>
+  <article class="guide-card">
+    <div class="guide-card__art guide-card__art--violet">
+      <span class="guide-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg></span>
+      <span class="guide-card__art-label">Study Planning</span>
+    </div>
+    <div class="guide-card__body">
+      <div class="guide-card__meta"><span class="badge badge--outline">Study Planning</span><span>8 min read</span></div>
+      <h3><a href="/guides/weekly-study-schedule/">How to Build a Weekly Study Schedule You Will Actually Follow</a></h3>
+      <p class="guide-card__excerpt">Turn exam dates and assignment deadlines into a realistic weekly plan using honest availability, short focused sessions, and clear priorities.</p>
+      <div class="guide-card__foot"><a class="link-arrow" href="/guides/weekly-study-schedule/">Read guide <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </article>
+        </div>
+        <div class="mt-4">
+          <a class="btn btn--secondary" href="/guides/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg> Browse all study guides</a>
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band">
+          <div class="cta-band__copy">
+            <h2>Ready to make this semester easier?</h2>
+            <p>Start with the GPA calculator, check what you need on your final, or build a study plan around your next deadline. Every tool is free and nothing leaves your browser.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--white btn--lg" href="/gpa-calculator/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg> Open GPA Calculator</a>
+            <a class="btn btn--outline-light btn--lg" href="#tools">Explore all tools</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    </main>
+    
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="/">
+            <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" role="img" aria-label="StudentTools Hub logo">
+  <defs>
+    <linearGradient id="sth-logo-grad-2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="44" height="44" rx="13" fill="url(#sth-logo-grad-2)"/>
+  <path d="M22 12.5 9 18.8l13 6.3 13-6.3-13-6.3Z" fill="#fff"/>
+  <path d="M14.5 22.2v5.4c0 2.3 3.4 4.1 7.5 4.1s7.5-1.8 7.5-4.1v-5.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 18.8v7.4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="35.5" cy="10.5" r="4.2" fill="#2DD4BF"/>
+  <path d="m35.5 8.2.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.6Z" fill="#fff"/>
+</svg>
+            <span class="brand__name">StudentTools <span>Hub</span></span>
+          </a>
+          <p class="footer__desc">Free, private, browser-based tools that help students calculate grades, format citations, count words, and plan study time — without an account.</p>
+          <div class="footer__badges">
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> 100% free</span>
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg> Private by design</span>
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg> No sign-up</span>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Tools</p>
+          <ul class="footer__links"><li><a href="/gpa-calculator/">GPA Calculator</a></li><li><a href="/final-grade-calculator/">Final Grade Calculator</a></li><li><a href="/apa-citation-generator/">APA Citation Generator</a></li><li><a href="/word-counter/">Word Counter</a></li><li><a href="/study-schedule-generator/">Study Schedule Generator</a></li></ul>
+        </div>
+        <div>
+          <p class="footer__heading">Resources</p>
+          <ul class="footer__links">
+            <li><a href="/guides/">All study guides</a></li>
+            <li><a href="/guides/how-to-calculate-gpa/">How to Calculate GPA</a></li><li><a href="/guides/how-to-calculate-final-grade/">How to Calculate the Grade You Need on a Final Exam</a></li><li><a href="/guides/apa-citation-basics/">APA 7th Edition Citation Basics</a></li><li><a href="/guides/how-long-is-a-500-word-essay/">How Long Is a 500-Word Essay?</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Legal</p>
+          <ul class="footer__links">
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><button type="button" class="footer__consent" data-consent-manage hidden>Ad consent settings</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 StudentTools Hub. Free educational tools for students.</p>
+        <p>Not affiliated with the American Psychological Association or any college or university.</p>
+      </div>
+    </div>
+  </footer>
+    
+    <script type="module" src="/src/entries/home.js"></script>
+  </body>
+</html>

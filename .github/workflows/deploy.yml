@@ -1,0 +1,105 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Resolve site URL and base path
+        id: site
+        shell: bash
+        run: |
+          REPO="${GITHUB_REPOSITORY#*/}"
+          OWNER="${GITHUB_REPOSITORY%/*}"
+          if [ -n "${{ vars.BASE_PATH }}" ]; then
+            BASE="${{ vars.BASE_PATH }}"
+          elif [ -n "${{ vars.CUSTOM_DOMAIN }}" ]; then
+            BASE="/"
+          elif [[ "$REPO" == *.github.io ]]; then
+            BASE="/"
+          else
+            BASE="/$REPO/"
+          fi
+          if [ -n "${{ vars.SITE_URL }}" ]; then
+            SITE="${{ vars.SITE_URL }}"
+          elif [ -n "${{ vars.CUSTOM_DOMAIN }}" ]; then
+            SITE="https://${{ vars.CUSTOM_DOMAIN }}"
+          else
+            SITE="https://${OWNER}.github.io"
+          fi
+          echo "base_path=$BASE" >> "$GITHUB_OUTPUT"
+          echo "site_url=$SITE" >> "$GITHUB_OUTPUT"
+          echo "Building with SITE_URL=$SITE and BASE_PATH=$BASE"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run automated tests
+        run: npm test
+
+      - name: Build production site
+        run: npm run build
+        env:
+          SITE_URL: ${{ steps.site.outputs.site_url }}
+          BASE_PATH: ${{ steps.site.outputs.base_path }}
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
+          ADSENSE_ENABLED: ${{ vars.ADSENSE_ENABLED }}
+          ADSENSE_PUBLISHER_ID: ${{ vars.ADSENSE_PUBLISHER_ID }}
+          ADSENSE_SITE_VERIFICATION: ${{ vars.ADSENSE_SITE_VERIFICATION }}
+          ANALYTICS_ENABLED: ${{ vars.ANALYTICS_ENABLED }}
+          ANALYTICS_MEASUREMENT_ID: ${{ vars.ANALYTICS_MEASUREMENT_ID }}
+
+      - name: Verify production output
+        run: npm run verify
+        env:
+          SITE_URL: ${{ steps.site.outputs.site_url }}
+          BASE_PATH: ${{ steps.site.outputs.base_path }}
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
+          ADSENSE_ENABLED: ${{ vars.ADSENSE_ENABLED }}
+          ADSENSE_PUBLISHER_ID: ${{ vars.ADSENSE_PUBLISHER_ID }}
+          ADSENSE_SITE_VERIFICATION: ${{ vars.ADSENSE_SITE_VERIFICATION }}
+          ANALYTICS_ENABLED: ${{ vars.ANALYTICS_ENABLED }}
+          ANALYTICS_MEASUREMENT_ID: ${{ vars.ANALYTICS_MEASUREMENT_ID }}
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

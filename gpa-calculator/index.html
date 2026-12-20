@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GPA Calculator — Free Semester &amp; Cumulative GPA Tool | StudentTools Hub</title>
+    <meta name="description" content="Free GPA calculator for college students. Calculate semester and cumulative GPA with credit hours, plus/minus grades, custom scales, and pass/fail exclusions." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="author" content="StudentTools Hub" />
+    <link rel="canonical" href="https://studenttools-hub.example/gpa-calculator/" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="StudentTools Hub" />
+    <meta property="og:title" content="GPA Calculator — Free Semester &amp; Cumulative GPA Tool | StudentTools Hub" />
+    <meta property="og:description" content="Free GPA calculator for college students. Calculate semester and cumulative GPA with credit hours, plus/minus grades, custom scales, and pass/fail exclusions." />
+    <meta property="og:url" content="https://studenttools-hub.example/gpa-calculator/" />
+    <meta property="og:image" content="https://studenttools-hub.example/assets/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="StudentTools Hub — free student tools for grades, writing, and study planning" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="GPA Calculator — Free Semester &amp; Cumulative GPA Tool | StudentTools Hub" />
+    <meta name="twitter:description" content="Free GPA calculator for college students. Calculate semester and cumulative GPA with credit hours, plus/minus grades, custom scales, and pass/fail exclusions." />
+    <meta name="twitter:image" content="https://studenttools-hub.example/assets/og-cover.png" />
+    <script>(function(){try{var t=localStorage.getItem('studenttools-hub:theme');if(t==='dark'){document.documentElement.dataset.theme='dark';}}catch(e){}})();</script>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://studenttools-hub.example/"},{"@type":"ListItem","position":2,"name":"GPA Calculator"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"GPA Calculator","url":"https://studenttools-hub.example/gpa-calculator/","description":"Calculate semester and cumulative GPA with credit-weighted courses, plus/minus grading, and custom grade scales.","applicationCategory":"EducationalApplication","operatingSystem":"Any modern web browser","browserRequirements":"Requires JavaScript. Runs entirely in the browser.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"StudentTools Hub","url":"https://studenttools-hub.example/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is GPA calculated?","acceptedAnswer":{"@type":"Answer","text":"Multiply each course’s grade point value by its credit hours to get quality points. Add the quality points for all included courses, then divide by the total included credit hours."}},{"@type":"Question","name":"What is the difference between semester GPA and cumulative GPA?","acceptedAnswer":{"@type":"Answer","text":"Semester GPA covers only the courses you enter for one term. Cumulative GPA combines your previous college coursework with your new courses, using previous GPA × previous credits plus new quality points."}},{"@type":"Question","name":"Does this calculator use my school’s grading scale?","acceptedAnswer":{"@type":"Answer","text":"Only if you select or enter it. The tool includes a standard 4.0 scale, a 4.0 scale with plus/minus grades, and an editable custom scale. Grading scales vary by school, so check your catalog or transcript key and customize the values if needed."}},{"@type":"Question","name":"How do pass/fail or ungraded courses affect my GPA?","acceptedAnswer":{"@type":"Answer","text":"Courses marked pass/fail, credit/no-credit, incomplete, withdrawn, or audited are usually excluded from GPA calculations. Choose the matching grade code or uncheck Count for that course, and confirm your school’s policy."}},{"@type":"Question","name":"Why does my result differ slightly from my transcript?","acceptedAnswer":{"@type":"Answer","text":"Your school may use a rounded previous GPA, different grade points, transfer credit rules, repeated-course policies, or more decimal places. Treat the calculator as a close estimate and ask your registrar when an exact figure matters."}},{"@type":"Question","name":"Is my grade information private?","acceptedAnswer":{"@type":"Answer","text":"Yes. Calculations run entirely in your browser and nothing is uploaded. The Save calculation button stores your entries only in this browser’s local storage, and you can clear that saved data at any time."}}]}</script>
+  </head>
+  <body data-page="gpa" data-ad-page="tool" data-base="/">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" role="img" aria-label="StudentTools Hub logo">
+  <defs>
+    <linearGradient id="sth-logo-grad-3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="44" height="44" rx="13" fill="url(#sth-logo-grad-3)"/>
+  <path d="M22 12.5 9 18.8l13 6.3 13-6.3-13-6.3Z" fill="#fff"/>
+  <path d="M14.5 22.2v5.4c0 2.3 3.4 4.1 7.5 4.1s7.5-1.8 7.5-4.1v-5.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 18.8v7.4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="35.5" cy="10.5" r="4.2" fill="#2DD4BF"/>
+  <path d="m35.5 8.2.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.6Z" fill="#fff"/>
+</svg>
+        <span class="brand__name">StudentTools <span>Hub</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Home</a></li>
+          
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-grades">
+          Grade Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-grades">
+          <li><a href="/gpa-calculator/" aria-current="page"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span><span class="dropdown__text"><strong>GPA Calculator</strong><span>Calculate semester and cumulative GPA.</span></span></a></li><li><a href="/final-grade-calculator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span><span class="dropdown__text"><strong>Final Grade Calculator</strong><span>Find the grade you need on your final exam.</span></span></a></li><li><a href="/guides/how-to-calculate-gpa/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>How to Calculate GPA</strong><span>Step-by-step guide</span></span></a></li>
+        </ul>
+      </li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-writing">
+          Writing Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-writing">
+          <li><a href="/apa-citation-generator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span><span class="dropdown__text"><strong>APA Citation Generator</strong><span>Format references for academic papers.</span></span></a></li><li><a href="/word-counter/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg></span><span class="dropdown__text"><strong>Word Counter</strong><span>Count words, characters, sentences, and paragraphs.</span></span></a></li><li><a href="/guides/apa-citation-basics/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>APA Citation Basics</strong><span>APA 7 guide with examples</span></span></a></li>
+        </ul>
+      </li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-study">
+          Study Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-study">
+          <li><a href="/study-schedule-generator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg></span><span class="dropdown__text"><strong>Study Schedule Generator</strong><span>Create a personalized study timetable.</span></span></a></li><li><a href="/guides/weekly-study-schedule/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>Weekly Study Schedule Guide</strong><span>Build a plan you can follow</span></span></a></li>
+        </ul>
+      </li>
+          <li><a class="nav-link" href="/guides/">Guides</a></li>
+          <li><a class="nav-link" href="/about/">About</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon--sun"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></span>
+          <span class="theme-icon--moon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg></span>
+        </button>
+        <a class="btn btn--primary btn--sm header__cta" href="/#tools">Browse Tools</a>
+        <button type="button" class="icon-btn nav-burger" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span class="burger-icon--open"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="burger-icon--close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile navigation" hidden>
+      
+        <div class="mobile-nav__group">
+          
+          <ul class="mobile-nav__links">
+            <li><a href="/">Home <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Grade Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/gpa-calculator/" aria-current="page">GPA Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/final-grade-calculator/">Final Grade Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/how-to-calculate-gpa/">How to Calculate GPA <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Writing Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/apa-citation-generator/">APA Citation Generator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/word-counter/">Word Counter <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/apa-citation-basics/">APA Citation Basics <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Study Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/study-schedule-generator/">Study Schedule Generator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/weekly-study-schedule/">Weekly Study Schedule Guide <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Explore</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/guides/">Guides <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/about/">About <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/contact/">Contact <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+      <a class="btn btn--primary btn--block mobile-nav__cta" href="/#tools">Browse All Tools</a>
+    </nav>
+  </header>
+    <main id="main" tabindex="-1">
+
+    <section class="page-hero page-hero--tool">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><ol><li><a href="/">Home</a></li><li><span aria-current="page">GPA Calculator</span></li></ol></div></nav>
+      <div class="container page-hero__inner">
+        <p class="eyebrow">Grade Tools</p>
+        <h1>GPA Calculator</h1>
+        <p class="page-hero__lead">Calculate your semester GPA or estimate your updated cumulative GPA using credit-weighted grade points. Supports a standard 4.0 scale, plus/minus grades, and fully custom grading scales — right in your browser.</p>
+        <div class="page-hero__meta">
+          <span class="badge badge--blue"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg> Credit-weighted</span>
+          <span class="badge badge--teal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg> Private &amp; local</span>
+          <span class="badge badge--outline"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8 5.2-5.5"/></svg> Free · No sign-up</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container tool-workspace">
+      <div id="gpa-app" data-tool="gpa-calculator">
+        <noscript><p class="noscript-note">The GPA Calculator needs JavaScript to run. Please enable JavaScript in your browser; all calculations happen on your device.</p></noscript>
+      </div>
+    </div>
+
+    <section class="article-section">
+      <div class="container article-shell">
+        <article class="article-main prose">
+          <h2 id="what-it-does">What this GPA calculator does</h2>
+          <p>Your grade point average is a <strong>credit-weighted average</strong> of your grades. A four-credit course changes your GPA more than a one-credit course, so simply averaging letter grades gives the wrong answer. This calculator applies the standard formula colleges use:</p>
+          <div class="formula-box">Quality points for a course = grade point value × credit hours<br>GPA = total quality points ÷ total included credits</div>
+          <p>Enter each course, choose its letter grade, and confirm the credit hours. The calculator fills in the grade point value from your selected scale, but you can edit a course’s grade points if your school uses an honors adjustment or another value. Courses you mark as pass/fail, incomplete, withdrawn, audited, or otherwise excluded stay in your list but do not enter the formula. Zero-credit courses are also excluded, with a note explaining why.</p>
+          <p><strong>Grading scales vary between schools.</strong> Some use a standard 4.0 scale, some add plus and minus steps, and others use 4.3, 5.0, or percentage-based systems. The calculator lets you switch between common scales or edit every grade value in the custom scale panel. Always confirm the scale with your school before making decisions that depend on the result.</p>
+
+          <h2 id="how-to-use">How to use the GPA calculator</h2>
+          <ol>
+            <li><strong>Choose semester or cumulative GPA.</strong> Semester mode calculates the GPA for the courses currently listed. Cumulative mode also asks for your previous cumulative GPA and previous completed credits.</li>
+            <li><strong>Select your grading scale.</strong> Pick Standard 4.0, 4.0 with plus/minus, or Custom scale. In custom mode, edit the grade labels and point values below the scale menu.</li>
+            <li><strong>Enter each course.</strong> Type a course name, select a letter grade, and enter the credit hours from your transcript or syllabus. Use <em>Add course</em> for more rows and the trash button to remove one.</li>
+            <li><strong>Check the grade points and Count box.</strong> Grade points fill in automatically. Uncheck <em>Count</em> for a course that should not affect your GPA, or choose an excluded grade code such as P, W, or I.</li>
+            <li><strong>Calculate.</strong> Select <em>Calculate GPA</em> to see your GPA, total credits, total quality points, and a course-by-course breakdown. If you change an entry, the result updates automatically.</li>
+            <li><strong>Save only if you want to.</strong> <em>Save calculation</em> stores your entries in this browser. <em>Load saved</em> restores them, and <em>Clear saved</em> removes the saved copy. Nothing is saved automatically.</li>
+          </ol>
+
+          
+
+          <h2 id="worked-example">Worked example: Mathematics and English</h2>
+          <p>Suppose you take Mathematics (grade A, 3 credits) and English (grade B, 4 credits) on a standard 4.0 scale where A = 4.0 and B = 3.0.</p>
+          <div class="example-card">
+            <span class="example-card__eyebrow"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 1.6 4.9L18.5 9.5l-4.9 1.6L12 16l-1.6-4.9L5.5 9.5l4.9-1.6L12 3Z"/><path d="m19 15 .7 2.1 2.1.7-2.1.7L19 20.6l-.7-2.1-2.1-.7 2.1-.7L19 15Z"/></svg> Sample calculation</span>
+            <h3>Two courses, different credit hours</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th scope="col">Course</th><th scope="col">Grade</th><th scope="col" class="num">Credits</th><th scope="col" class="num">Grade points</th><th scope="col" class="num">Quality points</th></tr></thead>
+                <tbody>
+                  <tr><td>Mathematics</td><td>A</td><td class="num">3</td><td class="num">4.0</td><td class="num">4.0 × 3 = 12.0</td></tr>
+                  <tr><td>English</td><td>B</td><td class="num">4</td><td class="num">3.0</td><td class="num">3.0 × 4 = 12.0</td></tr>
+                </tbody>
+                <tfoot><tr><td colspan="2">Total</td><td class="num">7</td><td class="num">—</td><td class="num">24.0</td></tr></tfoot>
+              </table>
+            </div>
+            <div class="example-result"><span>GPA = 24.0 ÷ 7 =</span><strong>3.43</strong></div>
+            <p class="field__hint mt-2">The exact result is 3.42857…, which rounds to 3.43. English earns the same quality points as Mathematics despite the lower grade because it carries four credits instead of three.</p>
+          </div>
+          <p>You can reproduce this example in the calculator with the <em>Try example</em> button. If you switch to the plus/minus scale, A is still 4.0 and B is still 3.0, so the result remains 3.43. Change English to B+ and the result becomes (12.0 + 13.2) ÷ 7 = 3.60.</p>
+
+          
+
+          <h2 id="cumulative-gpa">Cumulative GPA: combining old and new coursework</h2>
+          <p>Cumulative GPA includes every course that counts toward your degree, not just this term. Switch to <strong>Cumulative GPA</strong> to enter your previous cumulative GPA and previous completed credits along with your new courses. The calculator combines previous quality points with new quality points:</p>
+          <div class="formula-box">Updated cumulative GPA = (previous GPA × previous credits + new quality points) ÷ (previous credits + new credits)</div>
+          <p>For example, suppose you have a 3.20 cumulative GPA after 60 credits and then earn the 24 quality points from the Mathematics and English example above:</p>
+          <ul>
+            <li>Previous quality points: 3.20 × 60 = 192.00</li>
+            <li>Combined quality points: 192.00 + 24.00 = 216.00</li>
+            <li>Combined credits: 60 + 7 = 67</li>
+            <li>Updated cumulative GPA: 216.00 ÷ 67 = 3.2239… → <strong>3.22</strong></li>
+          </ul>
+          <div class="callout"><strong>About rounding:</strong> your transcript usually shows a rounded GPA such as 3.20 instead of 3.196. Multiplying that rounded value by 60 can shift the estimate slightly. Transfer credits, pass/fail courses, repeated courses, and grade replacement rules can shift it more. If you need the unrounded figure, your registrar has it.</div>
+          <p>If you have no previous college credits, enter 0 for previous completed credits. The calculator then treats your new coursework as the starting point for your cumulative GPA.</p>
+
+          <h2 id="gpa-scales">Understanding different GPA scales</h2>
+          <p>The two most common four-point scales are shown below. Neither is universal: some schools do not award minus grades, some count an A+ as 4.3 or 4.0, and others use a 5.0 or percentage system.</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th scope="col">Grade</th><th scope="col" class="num">Standard 4.0</th><th scope="col" class="num">4.0 with plus/minus</th></tr></thead>
+              <tbody>
+                <tr><td>A</td><td class="num">4.0</td><td class="num">4.0</td></tr>
+                <tr><td>A−</td><td class="num">—</td><td class="num">3.7</td></tr>
+                <tr><td>B+</td><td class="num">—</td><td class="num">3.3</td></tr>
+                <tr><td>B</td><td class="num">3.0</td><td class="num">3.0</td></tr>
+                <tr><td>B−</td><td class="num">—</td><td class="num">2.7</td></tr>
+                <tr><td>C+</td><td class="num">—</td><td class="num">2.3</td></tr>
+                <tr><td>C</td><td class="num">2.0</td><td class="num">2.0</td></tr>
+                <tr><td>D</td><td class="num">1.0</td><td class="num">1.0</td></tr>
+                <tr><td>F</td><td class="num">0.0</td><td class="num">0.0</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The plus/minus preset in this calculator also includes C− (1.7), D+ (1.3), and D− (0.7). If your school uses different steps, select <strong>Custom scale</strong> and edit the values. For deeper explanations and more examples, read our guide on <a href="/guides/how-to-calculate-gpa/">how to calculate GPA</a>.</p>
+
+          <h2 id="common-mistakes">Common mistakes to avoid</h2>
+          <ul>
+            <li><strong>Averaging GPAs equally.</strong> A one-credit A and a four-credit C do not average to 3.0; weighted by credits, they give (4 + 8) ÷ 5 = 2.4.</li>
+            <li><strong>Mixing grading scales.</strong> Do not use A− = 3.7 if your school does not award minus grades, and do not combine 4.0 and 5.0 values in one calculation.</li>
+            <li><strong>Including excluded courses.</strong> Pass/fail, incomplete, withdrawn, and zero-credit courses usually do not carry grade points.</li>
+            <li><strong>Using a rounded previous GPA.</strong> Rounding has a small effect that grows with the number of previous credits.</li>
+            <li><strong>Ignoring school policies.</strong> Repeated courses, transfer credits, and grade forgiveness rules can change which courses belong in the calculation.</li>
+          </ul>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>How is GPA calculated? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Multiply each course’s grade point value by its credit hours to get quality points. Add the quality points for all included courses, then divide by the total included credit hours.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>What is the difference between semester GPA and cumulative GPA? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Semester GPA covers only the courses you enter for one term. Cumulative GPA combines your previous college coursework with your new courses, using previous GPA × previous credits plus new quality points.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Does this calculator use my school’s grading scale? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Only if you select or enter it. The tool includes a standard 4.0 scale, a 4.0 scale with plus/minus grades, and an editable custom scale. Grading scales vary by school, so check your catalog or transcript key and customize the values if needed.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>How do pass/fail or ungraded courses affect my GPA? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Courses marked pass/fail, credit/no-credit, incomplete, withdrawn, or audited are usually excluded from GPA calculations. Choose the matching grade code or uncheck Count for that course, and confirm your school’s policy.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Why does my result differ slightly from my transcript? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Your school may use a rounded previous GPA, different grade points, transfer credit rules, repeated-course policies, or more decimal places. Treat the calculator as a close estimate and ask your registrar when an exact figure matters.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Is my grade information private? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Yes. Calculations run entirely in your browser and nothing is uploaded. The Save calculation button stores your entries only in this browser’s local storage, and you can clear that saved data at any time.</p></div>
+      </details></div>
+
+          <div class="article-block">
+            <h2>Related tools</h2>
+            <div class="related-grid">
+      <a class="related-card" href="/final-grade-calculator/">
+        <span class="related-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+        <strong>Final Grade Calculator</strong>
+        <span>Find the grade you need on your final exam.</span>
+      </a>
+      <a class="related-card" href="/apa-citation-generator/">
+        <span class="related-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span>
+        <strong>APA Citation Generator</strong>
+        <span>Format references for academic papers.</span>
+      </a>
+      <a class="related-card" href="/word-counter/">
+        <span class="related-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg></span>
+        <strong>Word Counter</strong>
+        <span>Count words, characters, sentences, and paragraphs.</span>
+      </a></div>
+          </div>
+        </article>
+
+        <aside class="article-sidebar" aria-label="GPA guide sidebar">
+          
+          <div class="sidebar-card">
+            <h2><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 6.5H20M8.5 12H20M8.5 17.5H20"/><path d="M4.2 6.5h.01M4.2 12h.01M4.2 17.5h.01"/></svg> On this page</h2>
+            <ul class="toc-list">
+              <li><a href="#what-it-does">What this tool does</a></li>
+              <li><a href="#how-to-use">How to use it</a></li>
+              <li><a href="#worked-example">Worked example</a></li>
+              <li><a href="#cumulative-gpa">Cumulative GPA</a></li>
+              <li><a href="#gpa-scales">GPA scales</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-card sidebar-card--soft">
+            <h2><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg> Keep learning</h2>
+            <ul class="sidebar-links">
+              <li><a href="/guides/how-to-calculate-gpa/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg> How to calculate GPA</a></li>
+              <li><a href="/final-grade-calculator/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> Final Grade Calculator</a></li>
+              <li><a href="/study-schedule-generator/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg> Study Schedule Generator</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-card sidebar-card--teal">
+            <h2><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg> Your grades stay private</h2>
+            <p>Every calculation runs in your browser. Your course names, grades, and credits are never uploaded. Saved calculations stay in this browser until you clear them.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+    </main>
+    
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="/">
+            <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" role="img" aria-label="StudentTools Hub logo">
+  <defs>
+    <linearGradient id="sth-logo-grad-4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="44" height="44" rx="13" fill="url(#sth-logo-grad-4)"/>
+  <path d="M22 12.5 9 18.8l13 6.3 13-6.3-13-6.3Z" fill="#fff"/>
+  <path d="M14.5 22.2v5.4c0 2.3 3.4 4.1 7.5 4.1s7.5-1.8 7.5-4.1v-5.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 18.8v7.4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="35.5" cy="10.5" r="4.2" fill="#2DD4BF"/>
+  <path d="m35.5 8.2.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.6Z" fill="#fff"/>
+</svg>
+            <span class="brand__name">StudentTools <span>Hub</span></span>
+          </a>
+          <p class="footer__desc">Free, private, browser-based tools that help students calculate grades, format citations, count words, and plan study time — without an account.</p>
+          <div class="footer__badges">
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> 100% free</span>
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg> Private by design</span>
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg> No sign-up</span>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Tools</p>
+          <ul class="footer__links"><li><a href="/gpa-calculator/">GPA Calculator</a></li><li><a href="/final-grade-calculator/">Final Grade Calculator</a></li><li><a href="/apa-citation-generator/">APA Citation Generator</a></li><li><a href="/word-counter/">Word Counter</a></li><li><a href="/study-schedule-generator/">Study Schedule Generator</a></li></ul>
+        </div>
+        <div>
+          <p class="footer__heading">Resources</p>
+          <ul class="footer__links">
+            <li><a href="/guides/">All study guides</a></li>
+            <li><a href="/guides/how-to-calculate-gpa/">How to Calculate GPA</a></li><li><a href="/guides/how-to-calculate-final-grade/">How to Calculate the Grade You Need on a Final Exam</a></li><li><a href="/guides/apa-citation-basics/">APA 7th Edition Citation Basics</a></li><li><a href="/guides/how-long-is-a-500-word-essay/">How Long Is a 500-Word Essay?</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Legal</p>
+          <ul class="footer__links">
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><button type="button" class="footer__consent" data-consent-manage hidden>Ad consent settings</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 StudentTools Hub. Free educational tools for students.</p>
+        <p>Not affiliated with the American Psychological Association or any college or university.</p>
+      </div>
+    </div>
+  </footer>
+    
+    <script type="module" src="/src/entries/gpa.js"></script>
+  </body>
+</html>

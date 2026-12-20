@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Free Word Counter — Count Words, Characters &amp; Reading Time | StudentTools Hub</title>
+    <meta name="description" content="Free online word counter for essays and assignments. Count words, characters, sentences, and paragraphs live, track a word goal, and estimate reading and speaking time privately." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="author" content="StudentTools Hub" />
+    <link rel="canonical" href="https://studenttools-hub.example/word-counter/" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="StudentTools Hub" />
+    <meta property="og:title" content="Free Word Counter — Count Words, Characters &amp; Reading Time | StudentTools Hub" />
+    <meta property="og:description" content="Free online word counter for essays and assignments. Count words, characters, sentences, and paragraphs live, track a word goal, and estimate reading and speaking time privately." />
+    <meta property="og:url" content="https://studenttools-hub.example/word-counter/" />
+    <meta property="og:image" content="https://studenttools-hub.example/assets/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="StudentTools Hub — free student tools for grades, writing, and study planning" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free Word Counter — Count Words, Characters &amp; Reading Time | StudentTools Hub" />
+    <meta name="twitter:description" content="Free online word counter for essays and assignments. Count words, characters, sentences, and paragraphs live, track a word goal, and estimate reading and speaking time privately." />
+    <meta name="twitter:image" content="https://studenttools-hub.example/assets/og-cover.png" />
+    <script>(function(){try{var t=localStorage.getItem('studenttools-hub:theme');if(t==='dark'){document.documentElement.dataset.theme='dark';}}catch(e){}})();</script>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://studenttools-hub.example/"},{"@type":"ListItem","position":2,"name":"Free Word Counter"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Free Word Counter","url":"https://studenttools-hub.example/word-counter/","description":"Count words, characters, sentences, and paragraphs live, track a word goal, and estimate reading and speaking time without uploading your text.","applicationCategory":"EducationalApplication","operatingSystem":"Any modern web browser","browserRequirements":"Requires JavaScript. Runs entirely in the browser.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"StudentTools Hub","url":"https://studenttools-hub.example/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this word counter free and private?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free, requires no account, and processes your text entirely in your browser. Your essay is not uploaded to a server, and it is not stored unless you explicitly choose Save draft."}},{"@type":"Question","name":"How does the word counter count words?","acceptedAnswer":{"@type":"Answer","text":"It uses the browser’s built-in Intl.Segmenter word segmentation where available, with a Unicode-aware fallback. Numbers count as words, punctuation and emoji do not, and hyphenated compounds such as well-known count as one word."}},{"@type":"Question","name":"Why does Microsoft Word or Google Docs show a slightly different count?","acceptedAnswer":{"@type":"Answer","text":"Different applications handle hyphenated words, dashes, slashes, numbers, symbols, footnotes, and non-English text in slightly different ways. The differences are usually small. Leave a few words of buffer under a strict limit."}},{"@type":"Question","name":"How many pages is 500 words?","acceptedAnswer":{"@type":"Answer","text":"About one page single-spaced or two pages double-spaced in 12-point Times New Roman with one-inch margins. Page counts vary with font, margins, spacing, and headings."}},{"@type":"Question","name":"How are reading time and speaking time estimated?","acceptedAnswer":{"@type":"Answer","text":"Reading time divides word count by your reading speed in words per minute (default 225 wpm). Speaking time uses your speaking speed (default 130 wpm). You can adjust both speeds in the tool."}},{"@type":"Question","name":"Does the word counter save my essay automatically?","acceptedAnswer":{"@type":"Answer","text":"No. Nothing is saved unless you choose Save draft. If you do, the draft stays in this browser’s local storage until you delete it or clear your browser data."}}]}</script>
+  </head>
+  <body data-page="word-counter" data-ad-page="tool" data-base="/">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="/">
+        <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" role="img" aria-label="StudentTools Hub logo">
+  <defs>
+    <linearGradient id="sth-logo-grad-9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="44" height="44" rx="13" fill="url(#sth-logo-grad-9)"/>
+  <path d="M22 12.5 9 18.8l13 6.3 13-6.3-13-6.3Z" fill="#fff"/>
+  <path d="M14.5 22.2v5.4c0 2.3 3.4 4.1 7.5 4.1s7.5-1.8 7.5-4.1v-5.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 18.8v7.4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="35.5" cy="10.5" r="4.2" fill="#2DD4BF"/>
+  <path d="m35.5 8.2.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.6Z" fill="#fff"/>
+</svg>
+        <span class="brand__name">StudentTools <span>Hub</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Home</a></li>
+          
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-grades">
+          Grade Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-grades">
+          <li><a href="/gpa-calculator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span><span class="dropdown__text"><strong>GPA Calculator</strong><span>Calculate semester and cumulative GPA.</span></span></a></li><li><a href="/final-grade-calculator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span><span class="dropdown__text"><strong>Final Grade Calculator</strong><span>Find the grade you need on your final exam.</span></span></a></li><li><a href="/guides/how-to-calculate-gpa/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>How to Calculate GPA</strong><span>Step-by-step guide</span></span></a></li>
+        </ul>
+      </li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-writing">
+          Writing Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-writing">
+          <li><a href="/apa-citation-generator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span><span class="dropdown__text"><strong>APA Citation Generator</strong><span>Format references for academic papers.</span></span></a></li><li><a href="/word-counter/" aria-current="page"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg></span><span class="dropdown__text"><strong>Word Counter</strong><span>Count words, characters, sentences, and paragraphs.</span></span></a></li><li><a href="/guides/apa-citation-basics/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>APA Citation Basics</strong><span>APA 7 guide with examples</span></span></a></li>
+        </ul>
+      </li>
+      <li class="nav-dropdown">
+        <button type="button" class="nav-link nav-toggle" aria-expanded="false" aria-controls="nav-menu-study">
+          Study Tools <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="dropdown" id="nav-menu-study">
+          <li><a href="/study-schedule-generator/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg></span><span class="dropdown__text"><strong>Study Schedule Generator</strong><span>Create a personalized study timetable.</span></span></a></li><li><a href="/guides/weekly-study-schedule/"><span class="dropdown__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg></span><span class="dropdown__text"><strong>Weekly Study Schedule Guide</strong><span>Build a plan you can follow</span></span></a></li>
+        </ul>
+      </li>
+          <li><a class="nav-link" href="/guides/">Guides</a></li>
+          <li><a class="nav-link" href="/about/">About</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button type="button" class="icon-btn theme-toggle" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+          <span class="theme-icon--sun"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></span>
+          <span class="theme-icon--moon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg></span>
+        </button>
+        <a class="btn btn--primary btn--sm header__cta" href="/#tools">Browse Tools</a>
+        <button type="button" class="icon-btn nav-burger" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span class="burger-icon--open"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span class="burger-icon--close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile navigation" hidden>
+      
+        <div class="mobile-nav__group">
+          
+          <ul class="mobile-nav__links">
+            <li><a href="/">Home <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Grade Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/gpa-calculator/">GPA Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/final-grade-calculator/">Final Grade Calculator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/how-to-calculate-gpa/">How to Calculate GPA <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Writing Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/apa-citation-generator/">APA Citation Generator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/word-counter/" aria-current="page">Word Counter <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/apa-citation-basics/">APA Citation Basics <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Study Tools</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/study-schedule-generator/">Study Schedule Generator <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/guides/weekly-study-schedule/">Weekly Study Schedule Guide <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="mobile-nav__group">
+          <p class="mobile-nav__heading">Explore</p>
+          <ul class="mobile-nav__links">
+            <li><a href="/guides/">Guides <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/about/">About <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li><li><a href="/contact/">Contact <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>
+          </ul>
+        </div>
+      <a class="btn btn--primary btn--block mobile-nav__cta" href="/#tools">Browse All Tools</a>
+    </nav>
+  </header>
+    <main id="main" tabindex="-1">
+
+    <section class="page-hero page-hero--tool">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><ol><li><a href="/">Home</a></li><li><span aria-current="page">Word Counter</span></li></ol></div></nav>
+      <div class="container page-hero__inner">
+        <p class="eyebrow">Writing Tools</p>
+        <h1>Free Word Counter</h1>
+        <p class="page-hero__lead">Paste an essay, assignment, or set of notes and see live word, character, sentence, and paragraph counts, plus reading time, speaking time, and a word goal tracker. Your text stays in your browser.</p>
+        <div class="page-hero__meta">
+          <span class="badge badge--amber"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h16M4 14h11M4 18h8"/></svg> Live statistics</span>
+          <span class="badge badge--blue"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg> Word goal tracker</span>
+          <span class="badge badge--teal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg> Text never uploaded</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container tool-workspace">
+      <div id="word-counter-app" data-tool="word-counter">
+        <noscript><p class="noscript-note">The Word Counter needs JavaScript to run. Please enable JavaScript in your browser; your text is processed locally and never uploaded.</p></noscript>
+      </div>
+    </div>
+
+    <section class="article-section">
+      <div class="container article-shell">
+        <article class="article-main prose">
+          <h2 id="what-it-does">What this word counter does</h2>
+          <p>The Word Counter is a distraction-free editor with live statistics. As you type or paste text, it updates:</p>
+          <ul>
+            <li><strong>Words:</strong> the number of word-like units, using Unicode-aware segmentation so accented letters and non-Latin scripts work correctly.</li>
+            <li><strong>Characters:</strong> every character in the text, including spaces and line breaks.</li>
+            <li><strong>Characters without spaces:</strong> letters, numbers, punctuation, and symbols, but not spaces, tabs, or line breaks.</li>
+            <li><strong>Sentences:</strong> sentence segments that contain at least one letter or number, with common abbreviations such as “Dr.” handled so they do not start a false new sentence.</li>
+            <li><strong>Paragraphs:</strong> non-empty lines or blocks separated by line breaks.</li>
+            <li><strong>Reading time and speaking time:</strong> estimates based on adjustable words-per-minute speeds.</li>
+          </ul>
+          <p>The editor also includes a word goal tracker, quick text actions, and an optional local draft so you can close the tab and come back later on the same device.</p>
+
+          <h2 id="how-to-use">How to use the word counter</h2>
+          <ol>
+            <li><strong>Paste or type your text.</strong> Click inside the editor and paste with Ctrl+V (or ⌘V on a Mac), or use the <em>Paste text</em> button if your browser allows clipboard access. Statistics update immediately.</li>
+            <li><strong>Set a word goal.</strong> Choose 500, 1,000, or 2,000 words, or type a custom target. The tracker shows your current count, words remaining, progress percentage, and a progress bar. If you go over your target, it shows how many words over you are.</li>
+            <li><strong>Adjust reading and speaking speeds.</strong> Move the sliders or type words per minute to match how quickly you read or speak. Reading and speaking times recalculate instantly.</li>
+            <li><strong>Clean up pasted text.</strong> <em>Remove extra spaces</em> collapses repeated spaces and tabs, trims each line, and reduces long runs of blank lines to a single blank line.</li>
+            <li><strong>Copy, download, or clear.</strong> Copy the text to your clipboard, download it as a plain-text file, or clear the editor. Clearing asks for confirmation first.</li>
+            <li><strong>Save a draft only if you want to.</strong> <em>Save draft</em> stores your text, word goal, and speed settings in this browser. <em>Load draft</em> restores them, and <em>Delete saved draft</em> removes the saved copy without changing the text in the editor.</li>
+          </ol>
+
+          
+
+          <h2 id="counting-behavior">How words, sentences, and paragraphs are counted</h2>
+          <p>Counting words sounds simple, but edge cases matter. Here is how this tool handles them:</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th scope="col">Input</th><th scope="col">How it is counted</th><th scope="col">Example</th></tr></thead>
+              <tbody>
+                <tr><td>Multiple spaces and line breaks</td><td>Collapsed as separators; they do not create empty words</td><td><code>Hello&nbsp;&nbsp;&nbsp;world</code> = 2 words</td></tr>
+                <tr><td>Punctuation</td><td>Not counted as words</td><td><code>Hello, world!</code> = 2 words</td></tr>
+                <tr><td>Numbers</td><td>Counted as words; decimals stay together</td><td><code>3.14 is pi</code> = 3 words</td></tr>
+                <tr><td>Contractions</td><td>Counted as one word</td><td><code>don't</code> = 1 word</td></tr>
+                <tr><td>Hyphenated compounds</td><td>Counted as one word by this tool</td><td><code>well-known</code> = 1 word</td></tr>
+                <tr><td>Emoji and symbols</td><td>Not counted as words, but included in character counts</td><td><code>Great job 🎉</code> = 2 words</td></tr>
+                <tr><td>Unicode and other languages</td><td>Segmented with the browser’s Unicode rules where available</td><td><code>Café résumé</code> = 2 words</td></tr>
+                <tr><td>Empty text</td><td>All counts and times are zero</td><td><code>   </code> = 0 words, 3 characters</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Word counts can differ between applications.</strong> Microsoft Word, Google Docs, Apple Pages, and online counters do not all treat hyphenated compounds, dashes, slashes, citations, footnotes, headers, or non-English scripts the same way. A small difference is normal. If your assignment has a strict limit, leave a few words of buffer and check which elements your instructor includes in the count.</p>
+          <p>For sentence counting, the tool avoids splitting after common abbreviations such as Dr., Mr., Mrs., Ms., Prof., e.g., i.e., and U.S., and it does not split decimals such as 3.14. Unusual punctuation or missing full stops can still affect the sentence count, so treat it as an estimate. Paragraphs are counted as non-empty lines; a paragraph separated by a single line break counts as a new paragraph.</p>
+
+          <h2 id="essay-length">How long is a 500-word essay?</h2>
+          <p>Word limits are easier to plan when you know what they look like on a page. In 12-point Times New Roman with one-inch margins:</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th scope="col">Word count</th><th scope="col" class="num">Single-spaced</th><th scope="col" class="num">Double-spaced</th><th scope="col">Reading time at 225 wpm</th></tr></thead>
+              <tbody>
+                <tr><td>250 words</td><td class="num">≈ ½ page</td><td class="num">≈ 1 page</td><td>≈ 1 min 7 sec</td></tr>
+                <tr><td>500 words</td><td class="num">≈ 1 page</td><td class="num">≈ 2 pages</td><td>≈ 2 min 13 sec</td></tr>
+                <tr><td>750 words</td><td class="num">≈ 1½ pages</td><td class="num">≈ 3 pages</td><td>≈ 3 min 20 sec</td></tr>
+                <tr><td>1,000 words</td><td class="num">≈ 2 pages</td><td class="num">≈ 4 pages</td><td>≈ 4 min 27 sec</td></tr>
+                <tr><td>1,500 words</td><td class="num">≈ 3 pages</td><td class="num">≈ 6 pages</td><td>≈ 6 min 40 sec</td></tr>
+                <tr><td>2,000 words</td><td class="num">≈ 4 pages</td><td class="num">≈ 8 pages</td><td>≈ 8 min 53 sec</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Formatting changes page counts: a larger font, wider margins, extra paragraph spacing, headings, or indented quotations all take up more room. Word count is the reliable target. For a full breakdown of 500-word essays, including speaking time and trimming tips, read our guide on <a href="/guides/how-long-is-a-500-word-essay/">how long a 500-word essay is</a>.</p>
+
+          
+
+          <h2 id="reading-time">How reading and speaking time are estimated</h2>
+          <p>Time estimates use a simple formula:</p>
+          <div class="formula-box">Time in minutes = word count ÷ words per minute</div>
+          <p>The default silent reading speed is <strong>225 words per minute</strong>, a typical average for college-level reading. The default speaking speed is <strong>130 words per minute</strong>, a clear presentation pace. A 500-word essay therefore takes about 2 minutes 13 seconds to read silently and about 3 minutes 51 seconds to read aloud.</p>
+          <p>Actual time depends on the text and the reader. Dense academic writing with unfamiliar vocabulary takes longer than a familiar news article, and a speech with pauses, slides, or audience reactions runs longer than the raw speaking rate suggests. Adjust the sliders or number fields to match your own pace; the estimates update immediately. If you are preparing a timed presentation, practice reading your text aloud and compare the real duration with the estimate.</p>
+
+          <h2 id="privacy">Privacy: your text stays in your browser</h2>
+          <p>The Word Counter runs entirely on your device. Your text is never sent to a server, and it is not stored automatically. The optional <em>Save draft</em> button uses your browser’s local storage only when you click it. That saved draft stays on the device and browser you used until you delete it, clear saved data, or clear your browser storage. If you share a computer, delete the saved draft when you finish.</p>
+
+          <h2 id="common-mistakes">Common mistakes when tracking word counts</h2>
+          <ul>
+            <li><strong>Counting references or title pages when the limit excludes them.</strong> Check what your instructor counts before trimming your argument.</li>
+            <li><strong>Cutting it too close to the maximum.</strong> Different apps disagree by a few words, so aim a little under a strict limit.</li>
+            <li><strong>Forgetting that citations add words.</strong> In-text citations and quotations count in most word processors unless your instructor says otherwise.</li>
+            <li><strong>Assuming a page count equals a word count.</strong> Formatting changes pages; your assignment’s word limit is the target.</li>
+            <li><strong>Using the default reading speed for a timed speech.</strong> Adjust the speaking speed to your actual pace and practice aloud.</li>
+          </ul>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Is this word counter free and private? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Yes. It is free, requires no account, and processes your text entirely in your browser. Your essay is not uploaded to a server, and it is not stored unless you explicitly choose Save draft.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>How does the word counter count words? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>It uses the browser’s built-in Intl.Segmenter word segmentation where available, with a Unicode-aware fallback. Numbers count as words, punctuation and emoji do not, and hyphenated compounds such as well-known count as one word.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Why does Microsoft Word or Google Docs show a slightly different count? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Different applications handle hyphenated words, dashes, slashes, numbers, symbols, footnotes, and non-English text in slightly different ways. The differences are usually small. Leave a few words of buffer under a strict limit.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>How many pages is 500 words? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>About one page single-spaced or two pages double-spaced in 12-point Times New Roman with one-inch margins. Page counts vary with font, margins, spacing, and headings.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>How are reading time and speaking time estimated? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>Reading time divides word count by your reading speed in words per minute (default 225 wpm). Speaking time uses your speaking speed (default 130 wpm). You can adjust both speeds in the tool.</p></div>
+      </details>
+      <details class="faq-item" >
+        <summary>Does the word counter save my essay automatically? <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="faq-answer"><p>No. Nothing is saved unless you choose Save draft. If you do, the draft stays in this browser’s local storage until you delete it or clear your browser data.</p></div>
+      </details></div>
+
+          <div class="article-block">
+            <h2>Related tools</h2>
+            <div class="related-grid">
+      <a class="related-card" href="/apa-citation-generator/">
+        <span class="related-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg></span>
+        <strong>APA Citation Generator</strong>
+        <span>Format references for academic papers.</span>
+      </a>
+      <a class="related-card" href="/gpa-calculator/">
+        <span class="related-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 7h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18.5h.01M12 18.5h.01M15.5 18.5h.01"/></svg></span>
+        <strong>GPA Calculator</strong>
+        <span>Calculate semester and cumulative GPA.</span>
+      </a>
+      <a class="related-card" href="/final-grade-calculator/">
+        <span class="related-card__icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+        <strong>Final Grade Calculator</strong>
+        <span>Find the grade you need on your final exam.</span>
+      </a></div>
+          </div>
+        </article>
+
+        <aside class="article-sidebar" aria-label="Word counter guide sidebar">
+          
+          <div class="sidebar-card">
+            <h2><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 6.5H20M8.5 12H20M8.5 17.5H20"/><path d="M4.2 6.5h.01M4.2 12h.01M4.2 17.5h.01"/></svg> On this page</h2>
+            <ul class="toc-list">
+              <li><a href="#what-it-does">What this tool does</a></li>
+              <li><a href="#how-to-use">How to use it</a></li>
+              <li><a href="#counting-behavior">How text is counted</a></li>
+              <li><a href="#essay-length">How long is 500 words?</a></li>
+              <li><a href="#reading-time">Reading &amp; speaking time</a></li>
+              <li><a href="#privacy">Privacy</a></li>
+              <li><a href="#common-mistakes">Common mistakes</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-card sidebar-card--soft">
+            <h2><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6.5C10.3 5.1 8 4.5 4.5 4.5v13c3.5 0 5.8.6 7.5 2 1.7-1.4 4-2 7.5-2v-13c-3.5 0-5.8.6-7.5 2Z"/><path d="M12 6.5v13"/></svg> Keep learning</h2>
+            <ul class="sidebar-links">
+              <li><a href="/guides/how-long-is-a-500-word-essay/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg> How long is a 500-word essay?</a></li>
+              <li><a href="/apa-citation-generator/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 7.5C6.5 8.5 5 10.8 5 14v2.5h5V11H7.6c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/><path d="M18.5 7.5c-3 1-4.5 3.3-4.5 6.5v2.5h5V11h-2.4c.2-1 .9-1.8 2.4-2.4l-.5-1.1Z"/></svg> APA Citation Generator</a></li>
+              <li><a href="/study-schedule-generator/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m8.5 15 2.3 2.3 4.7-4.8"/></svg> Study Schedule Generator</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-card sidebar-card--teal">
+            <h2><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg> Private by default</h2>
+            <p>Nothing you paste is uploaded, analyzed on a server, or saved without your explicit choice. Close the tab and the text is gone unless you saved a draft.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+    </main>
+    
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="/">
+            <svg class="brand-mark" viewBox="0 0 44 44" width="40" height="40" role="img" aria-label="StudentTools Hub logo">
+  <defs>
+    <linearGradient id="sth-logo-grad-10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="44" height="44" rx="13" fill="url(#sth-logo-grad-10)"/>
+  <path d="M22 12.5 9 18.8l13 6.3 13-6.3-13-6.3Z" fill="#fff"/>
+  <path d="M14.5 22.2v5.4c0 2.3 3.4 4.1 7.5 4.1s7.5-1.8 7.5-4.1v-5.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35 18.8v7.4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="35.5" cy="10.5" r="4.2" fill="#2DD4BF"/>
+  <path d="m35.5 8.2.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7.7-1.6Z" fill="#fff"/>
+</svg>
+            <span class="brand__name">StudentTools <span>Hub</span></span>
+          </a>
+          <p class="footer__desc">Free, private, browser-based tools that help students calculate grades, format citations, count words, and plan study time — without an account.</p>
+          <div class="footer__badges">
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> 100% free</span>
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3 7.6 7.5 9.5 4.5-1.9 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="m9 12 2.2 2.2L15.3 10"/></svg> Private by design</span>
+            <span class="footer__badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2.5"/></svg> No sign-up</span>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Tools</p>
+          <ul class="footer__links"><li><a href="/gpa-calculator/">GPA Calculator</a></li><li><a href="/final-grade-calculator/">Final Grade Calculator</a></li><li><a href="/apa-citation-generator/">APA Citation Generator</a></li><li><a href="/word-counter/">Word Counter</a></li><li><a href="/study-schedule-generator/">Study Schedule Generator</a></li></ul>
+        </div>
+        <div>
+          <p class="footer__heading">Resources</p>
+          <ul class="footer__links">
+            <li><a href="/guides/">All study guides</a></li>
+            <li><a href="/guides/how-to-calculate-gpa/">How to Calculate GPA</a></li><li><a href="/guides/how-to-calculate-final-grade/">How to Calculate the Grade You Need on a Final Exam</a></li><li><a href="/guides/apa-citation-basics/">APA 7th Edition Citation Basics</a></li><li><a href="/guides/how-long-is-a-500-word-essay/">How Long Is a 500-Word Essay?</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Legal</p>
+          <ul class="footer__links">
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="/terms/">Terms of Use</a></li>
+            <li><button type="button" class="footer__consent" data-consent-manage hidden>Ad consent settings</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 StudentTools Hub. Free educational tools for students.</p>
+        <p>Not affiliated with the American Psychological Association or any college or university.</p>
+      </div>
+    </div>
+  </footer>
+    
+    <script type="module" src="/src/entries/word-counter.js"></script>
+  </body>
+</html>

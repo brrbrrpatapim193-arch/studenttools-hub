@@ -1,0 +1,134 @@
+/* Print-only helper sections are hidden on screen. */
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 0.7in;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .ad-slot,
+  .consent-banner,
+  .article-sidebar,
+  .toolbar,
+  .schedule-toolbar,
+  .wc-toolbar,
+  .tool-shell__bar,
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: none !important;
+  }
+
+  body.print-mode > *:not(.print-only) {
+    display: none !important;
+  }
+
+  body.print-mode > .print-only {
+    display: block !important;
+    color: #000;
+    background: #fff;
+  }
+
+  .print-apa {
+    max-width: 6.5in;
+    margin: 0 auto;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    line-height: 2;
+  }
+
+  .print-apa h1 {
+    margin: 0 0 1em;
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  .print-apa p {
+    margin: 0;
+    padding-left: 0.5in;
+    text-indent: -0.5in;
+    break-inside: avoid;
+  }
+
+  .print-schedule {
+    max-width: 7.1in;
+    margin: 0 auto;
+    font-family: var(--font-sans);
+    color: #000;
+  }
+
+  .print-schedule h1 {
+    margin: 0 0 0.15em;
+    font-size: 20pt;
+    color: #000;
+  }
+
+  .print-schedule__meta {
+    margin: 0 0 1.1em;
+    font-size: 9.5pt;
+    color: #333;
+  }
+
+  .print-schedule__day {
+    margin-top: 1em;
+    break-inside: avoid;
+  }
+
+  .print-schedule__day h2 {
+    margin: 0 0 4pt;
+    padding-bottom: 2pt;
+    border-bottom: 1.5px solid #111;
+    font-size: 11.5pt;
+    color: #000;
+  }
+
+  .print-schedule table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10pt;
+  }
+
+  .print-schedule th,
+  .print-schedule td {
+    padding: 4pt 5pt;
+    text-align: left;
+    border-bottom: 1px solid #bbb;
+  }
+
+  .print-schedule th {
+    width: 26%;
+    white-space: nowrap;
+    font-weight: 700;
+  }
+
+  .print-schedule__legend {
+    margin-top: 1.2em;
+    font-size: 9pt;
+    color: #333;
+  }
+
+  a {
+    color: #000 !important;
+    text-decoration: none !important;
+  }
+}
