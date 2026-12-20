@@ -132,14 +132,19 @@ for (const [route, html] of htmlByRoute.entries()) {
   const pageType = html.match(/data-ad-page="([^"]+)"/)?.[1] || '';
   const eligible = settings.adsense.pageEligibility?.[pageType] !== false;
   const adsActive = settings.adsense.enabled && settings.adsense.publisherId;
+  const headHtml = html.split('</head>')[0] || '';
   if (!eligible) {
     check(slotMatches.length === 0, `${label}: ineligible page contains ad slots`);
+    check(!html.includes('adsbygoogle.js'), `${label}: ineligible page must not load the AdSense script`);
   }
   if (!adsActive) {
     check(slotMatches.length === 0, `${label}: ad slots present while advertising is disabled`);
     check(!html.includes('ad-slot--placeholder'), `${label}: placeholder ad markup present in production with ads disabled`);
+    check(!html.includes('adsbygoogle.js'), `${label}: AdSense script present while advertising is disabled`);
   } else if (eligible) {
     check(slotMatches.length > 0, `${label}: eligible page has no ad slots while advertising is enabled`);
+    const adsenseTag = `<script async id="studenttools-adsense-script" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(settings.adsense.publisherId)}" crossorigin="anonymous"></script>`;
+    check(headHtml.includes(adsenseTag), `${label}: missing the AdSense script tag in the page head`);
     const configured = slotMatches.filter((key) => Boolean(settings.adsense.slots[key]));
     if (configured.length === 0) {
       warnings.push(`${label}: advertising is enabled but no manual slot ID is configured for this page; manual slots stay hidden and AdSense Auto ads handles eligible pages.`);
@@ -149,7 +154,6 @@ for (const [route, html] of htmlByRoute.entries()) {
       warnings.push(`${label}: slot(s) without a configured ID stay hidden: ${unconfigured.join(', ')}`);
     }
     check(!html.includes('ad-slot--placeholder'), `${label}: development placeholder class present in production`);
-    check(!html.includes('adsbygoogle.js'), `${label}: AdSense script should be loaded by the consent-aware client module, not hard-coded`);
   }
 }
 

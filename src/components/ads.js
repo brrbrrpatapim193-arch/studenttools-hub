@@ -110,6 +110,20 @@ function adsenseScriptUrl(config) {
 }
 
 function loadAdsenseScript(config) {
+  // Production builds include the AdSense script tag in the page head on
+  // eligible pages; reuse it when present and only inject it when missing.
+  const existing = document.getElementById(AD_SCRIPT_ID);
+  if (existing) {
+    if (window.adsbygoogle) return Promise.resolve();
+    return new Promise((resolve, reject) => {
+      existing.addEventListener('load', () => resolve(), { once: true });
+      existing.addEventListener('error', () => reject(new Error('Script failed to load')), { once: true });
+      window.setTimeout(() => {
+        if (window.adsbygoogle) resolve();
+        else reject(new Error('Script did not load'));
+      }, 4000);
+    });
+  }
   return loadScriptOnce(AD_SCRIPT_ID, adsenseScriptUrl(config), { crossorigin: 'anonymous' });
 }
 

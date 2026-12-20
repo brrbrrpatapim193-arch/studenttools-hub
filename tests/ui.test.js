@@ -183,6 +183,27 @@ describe('Consent-gated AdSense loading in production', () => {
     expect(document.querySelector('script[src*="adsbygoogle"]')).toBeTruthy();
   });
 
+  it('reuses the AdSense script tag already present in the page head without injecting a duplicate', async () => {
+    document.body.dataset.adPage = 'home';
+    document.body.innerHTML = '<aside class="ad-slot" data-ad-slot="home-top" hidden><div class="ad-slot__frame" data-ad-frame hidden></div></aside>';
+    const headScript = document.createElement('script');
+    headScript.id = 'studenttools-adsense-script';
+    headScript.async = true;
+    headScript.src = scriptUrl;
+    headScript.setAttribute('crossorigin', 'anonymous');
+    document.head.appendChild(headScript);
+    window.adsbygoogle = [];
+
+    initConsentAndAds({ config: adsConfig({ slots: { 'home-top': '1112223334' } }), isDev: false });
+    document.querySelector('[data-consent="granted"]').click();
+    await Promise.resolve();
+    await Promise.resolve();
+
+    expect(document.querySelectorAll('script[src*="adsbygoogle"]')).toHaveLength(1);
+    expect(document.querySelectorAll('ins.adsbygoogle')).toHaveLength(1);
+    expect(window.adsbygoogle).toHaveLength(1);
+  });
+
   it('loads Auto ads immediately when consent is not required', () => {
     document.body.dataset.adPage = 'guide';
     initConsentAndAds({ config: adsConfig({ requireConsent: false }), isDev: false });

@@ -356,6 +356,14 @@ function renderHead(ctx, page, schemaList) {
   const adsenseMeta = settings.adsense.siteVerification
     ? `<meta name="google-adsense-account" content="${escapeAttr(settings.adsense.siteVerification)}" />`
     : '';
+  const adsConfigured = Boolean(settings.adsense.enabled && settings.adsense.publisherId);
+  const adsEligible = settings.adsense.pageEligibility?.[page.pageType] !== false;
+  // Official AdSense code snippet (site verification + Auto ads) on eligible
+  // pages in production builds. Dev builds keep placeholders only.
+  const adsenseScript =
+    !settings.dev && adsConfigured && adsEligible
+      ? `<script async id="studenttools-adsense-script" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${escapeAttr(settings.adsense.publisherId)}" crossorigin="anonymous"></script>`
+      : '';
 
   return `
   <head>
@@ -371,6 +379,7 @@ function renderHead(ctx, page, schemaList) {
     <link rel="icon" type="image/svg+xml" href="${escapeAttr(favicon)}" />
     <link rel="apple-touch-icon" href="${escapeAttr(appleIcon)}" />
     ${adsenseMeta}
+    ${adsenseScript}
     <meta property="og:type" content="${escapeAttr(ogType)}" />
     <meta property="og:site_name" content="${escapeAttr(settings.siteName)}" />
     <meta property="og:title" content="${escapeAttr(page.ogTitle || page.title)}" />

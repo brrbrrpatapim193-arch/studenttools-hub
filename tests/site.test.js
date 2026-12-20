@@ -220,6 +220,33 @@ describe('SEO files and subdirectory URLs', () => {
     expect(withEmailHtml).not.toContain('<form');
   });
 
+  it('adds the official AdSense script tag to the head of eligible pages only when advertising is enabled', () => {
+    const off = withEnv({ SITE_URL: 'https://example.org' }, () => resolveSettings({ dev: false }));
+    const offHome = renderDocument({ page: homePage, settings: off, pageModule: homePage });
+    expect(offHome).not.toContain('adsbygoogle.js');
+
+    const on = withEnv(
+      { SITE_URL: 'https://example.org', ADSENSE_ENABLED: 'true', ADSENSE_PUBLISHER_ID: 'ca-pub-2574383969944856' },
+      () => resolveSettings({ dev: false })
+    );
+    const onHome = renderDocument({ page: homePage, settings: on, pageModule: homePage });
+    const tag =
+      '<script async id="studenttools-adsense-script" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2574383969944856" crossorigin="anonymous"></script>';
+    expect(onHome.split('</head>')[0]).toContain(tag);
+
+    // Ineligible pages (contact, legal, about, 404) never load the AdSense script.
+    const onContact = renderDocument({ page: contactPage, settings: on, pageModule: contactPage });
+    expect(onContact).not.toContain('adsbygoogle.js');
+
+    // Development builds show placeholders only and never emit the AdSense script.
+    const dev = withEnv(
+      { ADSENSE_ENABLED: 'true', ADSENSE_PUBLISHER_ID: 'ca-pub-2574383969944856' },
+      () => resolveSettings({ dev: true })
+    );
+    const devHome = renderDocument({ page: homePage, settings: dev, pageModule: homePage });
+    expect(devHome).not.toContain('adsbygoogle.js');
+  });
+
   it('keeps the 404 page out of search results and out of the sitemap', () => {
     const settings2 = withEnv({ SITE_URL: 'https://example.org' }, () => resolveSettings({ dev: false }));
     const html = renderDocument({ page: notFoundPage, settings: settings2, pageModule: notFoundPage });

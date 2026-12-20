@@ -239,12 +239,12 @@ $env:BASE_PATH="/studenttools-hub/"; npm run preview
 ### 9. Configure AdSense
 
 1. Apply for and obtain approval for your own AdSense account directly with Google. **No AdSense approval is promised or implied by this template.**
-2. Add your site and verify ownership. You can set `adsense.siteVerification` to the `google-adsense-account` value Google provides; the build outputs the official `<meta name="google-adsense-account" content="…">` tag separately from the ad code.
+2. Add your site and verify ownership. You can set `adsense.siteVerification` to the `google-adsense-account` value Google provides; the build outputs the official `<meta name="google-adsense-account" content="…">` tag separately from the ad code. When advertising is enabled with a publisher ID, production builds also place the official AdSense script tag (`<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=…" crossorigin="anonymous"></script>`) in the `<head>` of eligible pages, which is what AdSense's site verification looks for.
 3. Choose how ads are placed:
-   - **Auto ads (simplest):** leave `adsense.slots` empty. After consent, the build's client loader adds the standard AdSense script (`adsbygoogle.js?client=…`) on eligible pages, and AdSense places ads automatically.
+   - **Auto ads (simplest):** leave `adsense.slots` empty. The AdSense script tag in the head of eligible pages lets AdSense place ads automatically.
    - **Manual placements:** create ad units in AdSense and copy their slot IDs into `adsense.slots` (or `ADSENSE_SLOT_*` variables). Each configured slot is filled after consent. Advertising stays disabled until `adsense.enabled` is `true` **and** a publisher ID is present.
 4. Configure consent and privacy requirements before going live:
-   - The built-in consent banner blocks AdSense and analytics until the visitor chooses **Allow** (when `requireConsent` is `true`). Visitors can revisit their choice via **Ad consent settings** in the footer.
+   - The AdSense script tag is part of the page head when advertising is enabled, so it loads with the page like Google's standard snippet. Manual ad slots and analytics still wait for the visitor to choose **Allow** on the built-in consent banner (when `requireConsent` is `true`). Visitors can revisit their choice via **Ad consent settings** in the footer.
    - For visitors in the EEA, UK, and Switzerland, Google requires a **Google-certified consent management platform (CMP)**. Configure Google's consent message in AdSense under **Privacy & messaging** and ensure your CMP is active. The built-in banner is a first-party gate and is not a replacement for a certified CMP where one is required.
    - Review Google's current AdSense policies, Google Publisher Policies, and site behavior requirements yourself; policies change over time.
    - Configure child- and teen-directed treatment and any required protections in AdSense. This site is intended for college and university students and is not directed to children under 13.
@@ -266,7 +266,7 @@ $env:BASE_PATH="/studenttools-hub/"; npm run preview
 | Guides hub | `guides-index` | Between guide groups |
 | Individual guides | `guide-inline`, `guide-sidebar`, `guide-bottom` | Between sections, desktop sidebar, below article |
 
-In development (`npm run dev`), subtle labeled placeholders show planned slots. In production, if advertising is disabled, no ad containers are emitted at all. If advertising is enabled, configured manual slots are revealed after consent; when no slot IDs are configured at all, the AdSense script for Auto ads loads after consent on eligible pages instead. In production, page-level eligibility in `adsense.pageEligibility` is enforced in both the generator and the client loader.
+In development (`npm run dev`), subtle labeled placeholders show planned slots and the AdSense script is never emitted. In production, if advertising is disabled, no ad containers and no AdSense script are emitted at all. If advertising is enabled, eligible pages carry the official AdSense script tag in the `<head>` (for site verification and Auto ads), and configured manual slots are revealed after consent. In production, page-level eligibility in `adsense.pageEligibility` is enforced in both the generator and the client loader; legal, contact, about, and 404 pages never load the AdSense script.
 
 ### 10. Request site review
 
