@@ -724,17 +724,23 @@
 }
 
 .contact-email {
-  display: inline-flex;
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 8px;
 }
 
+.contact-email .btn {
+  max-width: 100%;
+  white-space: normal;
+  flex-wrap: wrap;
+}
+
 .contact-email__address {
   font-weight: 700;
-  color: var(--primary-text);
-  overflow-wrap: anywhere;
+  color: inherit;
+  overflow-wrap: break-word;
 }
 
 .contact-topics {
