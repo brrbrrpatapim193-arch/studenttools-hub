@@ -6,6 +6,10 @@
  * - Production builds hide empty placeholders when advertising is disabled.
  * - When AdSense is enabled, only the official AdSense script and <ins> markup
  *   are used. Ads are hidden until consent is granted (when requireConsent is on).
+ * - Manual placements: when `adsense.slots` has ad unit IDs, each configured
+ *   slot is filled after consent.
+ * - Auto ads: when no manual slot IDs are configured, the standard AdSense
+ *   script is loaded after consent on eligible pages and AdSense places ads.
  */
 import { siteConfig } from '../config.js';
 
@@ -101,6 +105,25 @@ function loadScriptOnce(id, src, attributes = {}) {
   });
 }
 
+function adsenseScriptUrl(config) {
+  return `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(config.adsense.publisherId)}`;
+}
+
+function loadAdsenseScript(config) {
+  return loadScriptOnce(AD_SCRIPT_ID, adsenseScriptUrl(config), { crossorigin: 'anonymous' });
+}
+
+function hasManualSlotIds(config) {
+  return Object.values(config.adsense.slots || {}).some((id) => String(id || '').trim() !== '');
+}
+
+function mountAutoAds(config) {
+  const pageType = document.body?.dataset.adPage || '';
+  if (config.adsense.pageEligibility?.[pageType] === false) return;
+  // Auto ads: the AdSense script places ads itself; nothing is pushed manually.
+  loadAdsenseScript(config).catch(() => {});
+}
+
 function mountAdSlots(config) {
   const eligible = getEligibleSlots(config);
   const pending = [];
@@ -127,13 +150,9 @@ function mountAdSlots(config) {
     pending.push(ins);
   });
 
-  if (pending.length === 0) return;
+  if (pending.length === 0) return 0;
 
-  loadScriptOnce(
-    AD_SCRIPT_ID,
-    `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(config.adsense.publisherId)}`,
-    { crossorigin: 'anonymous' }
-  )
+  loadAdsenseScript(config)
     .then(() => {
       window.adsbygoogle = window.adsbygoogle || [];
       pending.forEach(() => {
@@ -150,6 +169,7 @@ function mountAdSlots(config) {
         slot.hidden = true;
       });
     });
+  return pending.length;
 }
 
 function loadAnalytics(config) {
@@ -229,9 +249,9 @@ function showConsentBanner(config, onDecision) {
   if (firstButton) firstButton.focus({ preventScroll: true });
 }
 
-export function initConsentAndAds() {
-  const config = siteConfig;
-  const isDev = Boolean(import.meta.env?.DEV);
+export function initConsentAndAds(options = {}) {
+  const config = options.config || siteConfig;
+  const isDev = options.isDev !== undefined ? Boolean(options.isDev) : Boolean(import.meta.env?.DEV);
   const adsConfigured = Boolean(config.adsense.enabled && config.adsense.publisherId);
   const analyticsConfigured = Boolean(config.analytics.enabled && config.analytics.measurementId);
   const manageButton = document.querySelector('[data-consent-manage]');
@@ -256,7 +276,12 @@ export function initConsentAndAds() {
 
   const applyChoice = (choice) => {
     if (choice === 'granted') {
-      if (adsConfigured) mountAdSlots(config);
+      if (adsConfigured) {
+        const mounted = mountAdSlots(config);
+        // With no manual ad unit IDs configured, use AdSense Auto ads on
+        // eligible pages by loading the standard AdSense script.
+        if (mounted === 0 && !hasManualSlotIds(config)) mountAutoAds(config);
+      }
       if (analyticsConfigured) loadAnalytics(config);
     } else {
       hideAllSlots();

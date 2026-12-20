@@ -142,7 +142,7 @@ for (const [route, html] of htmlByRoute.entries()) {
     check(slotMatches.length > 0, `${label}: eligible page has no ad slots while advertising is enabled`);
     const configured = slotMatches.filter((key) => Boolean(settings.adsense.slots[key]));
     if (configured.length === 0) {
-      warnings.push(`${label}: advertising is enabled but no slot ID is configured for this page; its ad slots stay hidden.`);
+      warnings.push(`${label}: advertising is enabled but no manual slot ID is configured for this page; manual slots stay hidden and AdSense Auto ads handles eligible pages.`);
     }
     const unconfigured = slotMatches.filter((key) => !settings.adsense.slots[key]);
     if (unconfigured.length > 0) {

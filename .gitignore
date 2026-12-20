@@ -13,3 +13,10 @@ npm-debug.log*
 Thumbs.db
 .idea/
 .vscode/
+
+# Local Netlify folder
+.netlify
+
+# Local agent tooling installed by Netlify
+.agents/
+opencode.jsonc

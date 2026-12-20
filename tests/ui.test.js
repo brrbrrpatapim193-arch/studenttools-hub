@@ -2,7 +2,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { initNavigation } from '../src/components/header/nav.js';
 import { initTheme, THEME_KEY } from '../src/components/theme.js';
-import { initConsentAndAds } from '../src/components/ads.js';
+import { initConsentAndAds, CONSENT_KEY } from '../src/components/ads.js';
 import { initGpaCalculator, GPA_STORAGE_KEY } from '../src/tools/gpa-calculator/ui.js';
 import { initFinalGradeCalculator } from '../src/tools/final-grade-calculator/ui.js';
 import { initWordCounter, WORD_COUNTER_DRAFT_KEY } from '../src/tools/word-counter/ui.js';
@@ -26,9 +26,11 @@ function headerMarkup() {
 
 beforeEach(() => {
   document.body.innerHTML = '';
+  document.head.innerHTML = '';
   document.body.removeAttribute('data-ad-page');
   document.documentElement.removeAttribute('data-theme');
   window.localStorage.clear();
+  delete window.adsbygoogle;
 });
 
 describe('Navigation and theme', () => {
@@ -96,6 +98,96 @@ describe('Advertising placeholders in development', () => {
     expect(slots[0].querySelector('[data-ad-placeholder]').hidden).toBe(false);
     // No AdSense script is injected in development.
     expect(document.querySelector('script[src*="adsbygoogle"]')).toBeNull();
+  });
+});
+
+describe('Consent-gated AdSense loading in production', () => {
+  const publisherId = 'ca-pub-2574383969944856';
+  const scriptUrl = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + publisherId;
+
+  function adsConfig(overrides = {}) {
+    return {
+      basePath: '/',
+      siteName: 'StudentTools Hub',
+      adsense: {
+        enabled: true,
+        publisherId,
+        requireConsent: true,
+        slots: {},
+        pageEligibility: {
+          home: true,
+          tool: true,
+          guide: true,
+          'guides-index': true,
+          about: false,
+          contact: false,
+          legal: false,
+          'not-found': false,
+        },
+        ...overrides,
+      },
+      analytics: { enabled: false, measurementId: '', requireConsent: true },
+    };
+  }
+
+  it('loads the AdSense script for Auto ads only after consent on eligible pages', () => {
+    document.body.dataset.adPage = 'home';
+    document.body.innerHTML = '<aside class="ad-slot" data-ad-slot="home-top" hidden><div data-ad-frame hidden></div></aside>';
+    initConsentAndAds({ config: adsConfig(), isDev: false });
+
+    // Before a choice: banner shown, no AdSense script, manual slots stay hidden.
+    expect(document.getElementById('consent-banner')).toBeTruthy();
+    expect(document.querySelector('script[src*="adsbygoogle"]')).toBeNull();
+    expect(document.querySelector('[data-ad-slot]').hidden).toBe(true);
+
+    document.querySelector('[data-consent="granted"]').click();
+    const script = document.getElementById('studenttools-adsense-script');
+    expect(script).toBeTruthy();
+    expect(script.getAttribute('src')).toBe(scriptUrl);
+    expect(script.getAttribute('crossorigin')).toBe('anonymous');
+    expect(document.getElementById('consent-banner')).toBeNull();
+    // Auto ads needs no manual slot: the empty manual slot stays hidden.
+    expect(document.querySelector('[data-ad-slot]').hidden).toBe(true);
+    expect(window.localStorage.getItem(CONSENT_KEY)).toBe('granted');
+  });
+
+  it('keeps the AdSense script off when the visitor declines', () => {
+    document.body.dataset.adPage = 'tool';
+    initConsentAndAds({ config: adsConfig(), isDev: false });
+    document.querySelector('[data-consent="denied"]').click();
+    expect(document.querySelector('script[src*="adsbygoogle"]')).toBeNull();
+    expect(window.localStorage.getItem(CONSENT_KEY)).toBe('denied');
+  });
+
+  it('never loads Auto ads on ineligible pages such as legal or contact pages', () => {
+    document.body.dataset.adPage = 'legal';
+    initConsentAndAds({ config: adsConfig(), isDev: false });
+    document.querySelector('[data-consent="granted"]').click();
+    expect(document.querySelector('script[src*="adsbygoogle"]')).toBeNull();
+  });
+
+  it('fills configured manual ad units in their slots instead of using Auto ads', () => {
+    document.body.dataset.adPage = 'home';
+    document.body.innerHTML =
+      '<aside class="ad-slot" data-ad-slot="home-top" hidden><div class="ad-slot__frame" data-ad-frame hidden></div></aside>' +
+      '<aside class="ad-slot" data-ad-slot="home-middle" hidden><div class="ad-slot__frame" data-ad-frame hidden></div></aside>';
+    initConsentAndAds({ config: adsConfig({ slots: { 'home-top': '1112223334' } }), isDev: false });
+    document.querySelector('[data-consent="granted"]').click();
+
+    const units = document.querySelectorAll('ins.adsbygoogle');
+    expect(units).toHaveLength(1);
+    expect(units[0].getAttribute('data-ad-client')).toBe(publisherId);
+    expect(units[0].getAttribute('data-ad-slot')).toBe('1112223334');
+    expect(document.querySelector('[data-ad-slot="home-top"]').hidden).toBe(false);
+    expect(document.querySelector('[data-ad-slot="home-middle"]').hidden).toBe(true);
+    expect(document.querySelector('script[src*="adsbygoogle"]')).toBeTruthy();
+  });
+
+  it('loads Auto ads immediately when consent is not required', () => {
+    document.body.dataset.adPage = 'guide';
+    initConsentAndAds({ config: adsConfig({ requireConsent: false }), isDev: false });
+    expect(document.getElementById('consent-banner')).toBeNull();
+    expect(document.querySelector('script[src*="adsbygoogle"]')).toBeTruthy();
   });
 });
 

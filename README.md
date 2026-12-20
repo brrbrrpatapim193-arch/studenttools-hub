@@ -240,7 +240,9 @@ $env:BASE_PATH="/studenttools-hub/"; npm run preview
 
 1. Apply for and obtain approval for your own AdSense account directly with Google. **No AdSense approval is promised or implied by this template.**
 2. Add your site and verify ownership. You can set `adsense.siteVerification` to the `google-adsense-account` value Google provides; the build outputs the official `<meta name="google-adsense-account" content="…">` tag separately from the ad code.
-3. Create ad units in AdSense and copy their slot IDs into `adsense.slots` (or `ADSENSE_SLOT_*` variables). Advertising stays disabled until `adsense.enabled` is `true` **and** a publisher ID is present.
+3. Choose how ads are placed:
+   - **Auto ads (simplest):** leave `adsense.slots` empty. After consent, the build's client loader adds the standard AdSense script (`adsbygoogle.js?client=…`) on eligible pages, and AdSense places ads automatically.
+   - **Manual placements:** create ad units in AdSense and copy their slot IDs into `adsense.slots` (or `ADSENSE_SLOT_*` variables). Each configured slot is filled after consent. Advertising stays disabled until `adsense.enabled` is `true` **and** a publisher ID is present.
 4. Configure consent and privacy requirements before going live:
    - The built-in consent banner blocks AdSense and analytics until the visitor chooses **Allow** (when `requireConsent` is `true`). Visitors can revisit their choice via **Ad consent settings** in the footer.
    - For visitors in the EEA, UK, and Switzerland, Google requires a **Google-certified consent management platform (CMP)**. Configure Google's consent message in AdSense under **Privacy & messaging** and ensure your CMP is active. The built-in banner is a first-party gate and is not a replacement for a certified CMP where one is required.
@@ -264,7 +266,7 @@ $env:BASE_PATH="/studenttools-hub/"; npm run preview
 | Guides hub | `guides-index` | Between guide groups |
 | Individual guides | `guide-inline`, `guide-sidebar`, `guide-bottom` | Between sections, desktop sidebar, below article |
 
-In development (`npm run dev`), subtle labeled placeholders show planned slots. In production, if advertising is disabled, no ad containers are emitted at all; if advertising is enabled, only configured slots are revealed after consent. In production, page-level eligibility in `adsense.pageEligibility` is enforced in both the generator and the client loader.
+In development (`npm run dev`), subtle labeled placeholders show planned slots. In production, if advertising is disabled, no ad containers are emitted at all. If advertising is enabled, configured manual slots are revealed after consent; when no slot IDs are configured at all, the AdSense script for Auto ads loads after consent on eligible pages instead. In production, page-level eligibility in `adsense.pageEligibility` is enforced in both the generator and the client loader.
 
 ### 10. Request site review
 

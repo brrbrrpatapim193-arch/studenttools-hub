@@ -1,0 +1,16 @@
+# Netlify deployment for StudentTools Hub (primary public site).
+# The GitHub Pages workflow passes its own SITE_URL and BASE_PATH, so these
+# values only apply to Netlify builds and `netlify deploy`.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  SITE_URL = "https://studenttools-hub-app.netlify.app"
+  BASE_PATH = "/"
+  CONTACT_EMAIL = "brrbrrpatapim193@gmail.com"
+  ADSENSE_ENABLED = "true"
+  ADSENSE_PUBLISHER_ID = "ca-pub-2574383969944856"
+  ADSENSE_SITE_VERIFICATION = "ca-pub-2574383969944856"
